@@ -174,5 +174,181 @@
     "sideB": "J",
     "interestsA": ["adaptability", "exploration"],
     "interestsB": ["planning", "organization"]
+  },
+  {
+    "id": "q17",
+    "mission": 1,
+    "text": "I feel energized when I meet new people and strike up a conversation easily.",
+    "textBn": "নতুন মানুষের সাথে পরিচিত হতে আর সহজে কথা বলতে পারলে আমার মন ভালো হয়ে যায়।",
+    "dimension": "EI",
+    "sideA": "E",
+    "sideB": "I",
+    "interestsA": ["people", "collaboration"],
+    "interestsB": ["independent", "reflection"]
+  },
+  {
+    "id": "q18",
+    "mission": 1,
+    "text": "I trust real-world experience and proven methods more than untested theories.",
+    "textBn": "অজানা তত্ত্বের চেয়ে বাস্তব অভিজ্ঞতা আর আগে কাজ করেছে এমন নিয়মের ওপর আমি বেশি ভরসা করি।",
+    "dimension": "SN",
+    "sideA": "S",
+    "sideB": "N",
+    "interestsA": ["practical", "hands-on"],
+    "interestsB": ["ideas", "innovation"]
+  },
+  {
+    "id": "q19",
+    "mission": 1,
+    "text": "When two friends disagree, I care more about keeping peace than proving who is right.",
+    "textBn": "দুই বন্ধুর মধ্যে ঝগড়া হলে কে ঠিক সেটা প্রমাণের চেয়ে সম্পর্কটা ঠিক রাখা আমার কাছে বেশি জরুরি।",
+    "dimension": "TF",
+    "sideA": "F",
+    "sideB": "T",
+    "interestsA": ["people", "support"],
+    "interestsB": ["analysis", "systems"]
+  },
+  {
+    "id": "q20",
+    "mission": 1,
+    "text": "I like finishing my main tasks first before taking time to relax.",
+    "textBn": "আগে জরুরি কাজগুলো শেষ করে তারপর আরাম করে সময় কাটাতে আমার ভালো লাগে।",
+    "dimension": "JP",
+    "sideA": "J",
+    "sideB": "P",
+    "interestsA": ["planning", "organization"],
+    "interestsB": ["adaptability", "exploration"]
+  },
+  {
+    "id": "q21",
+    "mission": 2,
+    "text": "After spending hours with a large crowd, I need quiet time alone to recharge.",
+    "textBn": "অনেক মানুষের ভিড়ে কয়েক ঘণ্টা থাকার পর নিজের মতো একা কিছু সময় না কাটালে আমার ক্লান্ত লাগে।",
+    "dimension": "EI",
+    "sideA": "I",
+    "sideB": "E",
+    "interestsA": ["independent", "reflection"],
+    "interestsB": ["people", "collaboration"]
+  },
+  {
+    "id": "q22",
+    "mission": 2,
+    "text": "I enjoy imagining how things could be different in the future rather than keeping them as they are.",
+    "textBn": "সবকিছু যেমন আছে তেমন রাখার চেয়ে ভবিষ্যতে কীভাবে নতুন কিছু করা যায় তা ভাবতে আমার ভালো লাগে।",
+    "dimension": "SN",
+    "sideA": "N",
+    "sideB": "S",
+    "interestsA": ["ideas", "innovation"],
+    "interestsB": ["practical", "hands-on"]
+  },
+  {
+    "id": "q23",
+    "mission": 2,
+    "text": "When solving a problem, I look at the facts and logic first before considering anyone's feelings.",
+    "textBn": "কোনো সমস্যা সমাধানের সময় কার কী মনে হবে তা ভাবার আগে আমি যুক্তি আর আসল তথ্য দেখি।",
+    "dimension": "TF",
+    "sideA": "T",
+    "sideB": "F",
+    "interestsA": ["analysis", "systems"],
+    "interestsB": ["people", "support"]
+  },
+  {
+    "id": "q24",
+    "mission": 2,
+    "text": "I prefer going with the flow of the day instead of following a strict schedule.",
+    "textBn": "কঠোর রুটিন মেনে চলার চেয়ে দিনের অবস্থা বুঝে নিজের মতো কাজ করতে আমার বেশি ভালো লাগে।",
+    "dimension": "JP",
+    "sideA": "P",
+    "sideB": "J",
+    "interestsA": ["adaptability", "exploration"],
+    "interestsB": ["planning", "organization"]
+  },
+  {
+    "id": "q25",
+    "mission": 3,
+    "text": "I usually prefer working alongside a lively team rather than working alone at a quiet desk.",
+    "textBn": "নিরিবিলি একা বসে কাজ করার চেয়ে প্রাণবন্ত একটা দলের সাথে মিলে কাজ করতে আমার বেশি ভালো লাগে।",
+    "dimension": "EI",
+    "sideA": "E",
+    "sideB": "I",
+    "interestsA": ["people", "collaboration"],
+    "interestsB": ["independent", "reflection"]
+  },
+  {
+    "id": "q26",
+    "mission": 3,
+    "text": "I pay close attention to small, practical details that others often miss.",
+    "textBn": "কাজের ছোট ছোট জরুরি দিকগুলো আমার চোখে সহজে পড়ে, যেগুলো অনেকে খেয়াল করে না।",
+    "dimension": "SN",
+    "sideA": "S",
+    "sideB": "N",
+    "interestsA": ["practical", "hands-on"],
+    "interestsB": ["ideas", "innovation"]
+  },
+  {
+    "id": "q27",
+    "mission": 3,
+    "text": "I naturally notice when someone around me is upset, even if they do not say anything.",
+    "textBn": "আশেপাশের কেউ কিছু না বললেও তার মন খারাপ থাকলে আমি সহজেই বুঝতে পারি।",
+    "dimension": "TF",
+    "sideA": "F",
+    "sideB": "T",
+    "interestsA": ["people", "support"],
+    "interestsB": ["analysis", "systems"]
+  },
+  {
+    "id": "q28",
+    "mission": 3,
+    "text": "I feel more comfortable when my workspace, files, and plans are neatly organized.",
+    "textBn": "আমার কাজের জায়গা, ফাইল আর পরিকল্পনা গুছানো থাকলে আমি অনেক স্বস্তি পাই।",
+    "dimension": "JP",
+    "sideA": "J",
+    "sideB": "P",
+    "interestsA": ["planning", "organization"],
+    "interestsB": ["adaptability", "exploration"]
+  },
+  {
+    "id": "q29",
+    "mission": 4,
+    "text": "I prefer having deep conversations with one or two close friends over chatting in a big group.",
+    "textBn": "বড় দলের আড্ডার চেয়ে এক-দুজন কাছের বন্ধুর সাথে মন খুলে কথা বলতে আমার বেশি ভালো লাগে।",
+    "dimension": "EI",
+    "sideA": "I",
+    "sideB": "E",
+    "interestsA": ["independent", "reflection"],
+    "interestsB": ["people", "collaboration"]
+  },
+  {
+    "id": "q30",
+    "mission": 4,
+    "text": "I get bored easily with routine tasks and prefer exploring fresh concepts and big ideas.",
+    "textBn": "একই ধরনের কাজে আমি তাড়াতাড়ি বিরক্ত হই; নতুন ধারণা আর বড় স্বপ্ন নিয়ে ভাবতে আমার বেশি ভালো লাগে।",
+    "dimension": "SN",
+    "sideA": "N",
+    "sideB": "S",
+    "interestsA": ["ideas", "innovation"],
+    "interestsB": ["practical", "hands-on"]
+  },
+  {
+    "id": "q31",
+    "mission": 4,
+    "text": "Fairness means applying the same clear rules to everyone, without making exceptions.",
+    "textBn": "ন্যায্যতা মানে হলো কারও জন্য আলাদা ছাড় না দিয়ে সবার জন্য একই নিয়ম মেনে চলা।",
+    "dimension": "TF",
+    "sideA": "T",
+    "sideB": "F",
+    "interestsA": ["analysis", "systems"],
+    "interestsB": ["people", "support"]
+  },
+  {
+    "id": "q32",
+    "mission": 4,
+    "text": "I often do my best work right before a deadline, when the pressure pushes me to focus.",
+    "textBn": "শেষ সময়ের চাপে পড়লে আমার মনোযোগ বেড়ে যায় এবং তখনই আমি সবচেয়ে ভালো কাজ করতে পারি।",
+    "dimension": "JP",
+    "sideA": "P",
+    "sideB": "J",
+    "interestsA": ["adaptability", "exploration"],
+    "interestsB": ["planning", "organization"]
   }
 ]
