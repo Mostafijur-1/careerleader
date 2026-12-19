@@ -388,19 +388,24 @@ export default function AssessmentPage() {
     }
   }
 
-  // Active section indicator checklist based on the 5 loaded questions
+  // Dynamic section indicator checklist based on loaded questions
+  const personalityQs = qs.filter(q => q.dimension === 'EI' || q.dimension === 'SN')
+  const workStyleQs = qs.filter(q => q.dimension === 'TF' || q.dimension === 'JP')
+  const currentQ = qs[currentQuestion]
+  const toBnDigits = (n: number) => String(n).replace(/\d/g, d => '০১২৩৪৫৬৭৮৯'[Number(d)])
+
   const sectionChecklist = [
     { 
       name: lang === 'bn' ? "ব্যক্তিত্ব (Personality)" : "Personality", 
-      qsCount: lang === 'bn' ? "৩টি প্রশ্ন" : "3 Questions", 
-      isCompleted: !!(answers['q1'] && answers['q2'] && answers['q5']),
-      isActive: currentQuestion === 0 || currentQuestion === 1 || currentQuestion === 4
+      qsCount: lang === 'bn' ? `${toBnDigits(personalityQs.length)}টি প্রশ্ন` : `${personalityQs.length} Questions`, 
+      isCompleted: personalityQs.length > 0 && personalityQs.every(q => answers[q.id] !== undefined),
+      isActive: !!currentQ && (currentQ.dimension === 'EI' || currentQ.dimension === 'SN')
     },
     { 
-      name: lang === 'bn' ? "আগ্রহ (Interests)" : "Interests", 
-      qsCount: lang === 'bn' ? "২টি প্রশ্ন" : "2 Questions", 
-      isCompleted: !!(answers['q3'] && answers['q4']),
-      isActive: currentQuestion === 2 || currentQuestion === 3
+      name: lang === 'bn' ? "আগ্রহ ও কাজের ধরন (Interests)" : "Interests", 
+      qsCount: lang === 'bn' ? `${toBnDigits(workStyleQs.length)}টি প্রশ্ন` : `${workStyleQs.length} Questions`, 
+      isCompleted: workStyleQs.length > 0 && workStyleQs.every(q => answers[q.id] !== undefined),
+      isActive: !!currentQ && (currentQ.dimension === 'TF' || currentQ.dimension === 'JP')
     },
     { 
       name: lang === 'bn' ? "দক্ষতা (Skills)" : "Skills", 

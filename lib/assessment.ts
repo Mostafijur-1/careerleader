@@ -14,8 +14,15 @@ type Answer = {
   answer: string | number
 }
 
+const CANONICAL_POLES: Record<'EI' | 'SN' | 'TF' | 'JP', [string, string]> = {
+  EI: ['E', 'I'],
+  SN: ['S', 'N'],
+  TF: ['T', 'F'],
+  JP: ['J', 'P'],
+}
+
 export function scoreAssessment(answers: Answer[]) {
-  const dims: Record<string, number> = { EI: 0, SN: 0, TF: 0, JP: 0 }
+  const dims: Record<'EI' | 'SN' | 'TF' | 'JP', number> = { EI: 0, SN: 0, TF: 0, JP: 0 }
   const interestCounts: Record<string, number> = {}
 
   const qmap: Record<string, Question> = {}
@@ -41,7 +48,9 @@ export function scoreAssessment(answers: Answer[]) {
       }
     }
 
-    dims[q.dimension] += val
+    const [canonicalA] = CANONICAL_POLES[q.dimension]
+    const polarity = q.sideA.toUpperCase() === canonicalA ? 1 : -1
+    dims[q.dimension] += val * polarity
 
     if (q.interests) {
       for (const it of q.interests) interestCounts[it] = (interestCounts[it] || 0) + Math.abs(val)
@@ -49,9 +58,8 @@ export function scoreAssessment(answers: Answer[]) {
   }
 
   function pick(dim: 'EI' | 'SN' | 'TF' | 'JP') {
-    const q = (questions as Question[]).find(x => x.dimension === dim)
-    if (!q) return 'X'
-    return dims[dim] >= 0 ? q.sideA : q.sideB
+    const [poleA, poleB] = CANONICAL_POLES[dim]
+    return dims[dim] >= 0 ? poleA : poleB
   }
 
   const personality = `${pick('EI')}${pick('SN')}${pick('TF')}${pick('JP')}`
