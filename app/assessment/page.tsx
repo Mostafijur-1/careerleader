@@ -79,15 +79,15 @@ const GAME_SCENES: Record<string, { en: GameScene; bn: GameScene }> = {
   q1: {
     en: {
       prompt: "It's your first day on a new project team, and everyone is sitting around the table looking a bit shy—nobody has broken the ice yet. What feels most natural to you?",
-      optionA: "Start a casual conversation and get everyone talking.",
-      optionB: "Take a moment to gather my thoughts quietly before speaking up.",
+      optionA: "Smile, ask a casual question, and get everyone chatting so the room loosens up.",
+      optionB: "Stay quiet for a bit, listen to how the room feels, and share my thoughts once they're clear.",
       feedbackA: "People relax quickly and the room starts buzzing with ideas.",
       feedbackB: "Your thoughtful point gives everyone a clear place to start.",
     },
     bn: {
       prompt: "নতুন একটা প্রজেক্ট বা টিমে প্রথম দিন—সবাই মিলে বসেছেন, কিন্তু এখনো তেমন পরিচয় না হওয়ায় কেউ কথা বলছেন না, পরিবেশটা বেশ চুপচাপ। এমন অবস্থায় আপনি সাধারণত কী করেন?",
-      optionA: "নিজে থেকেই সহজভাবে কথা শুরু করে সবাইকে আড্ডা ও আলোচনায় নিয়ে আসি।",
-      optionB: "আগে নিজে চুপচাপ একটু ভেবে গুছিয়ে নিই, তারপর সবার সাথে কথা বলি।",
+      optionA: "নিজে থেকেই হাসিমুখে হালকা কোনো কথা বা প্রশ্ন করে সবার জড়তা ভাঙার চেষ্টা করি।",
+      optionB: "আগে চুপচাপ একটু সময় নিয়ে সবার ভাবগতিক বুঝি, তারপর নিজের কথাটা গুছিয়ে বলি।",
       feedbackA: "সবাই জড়তা কাটিয়ে কথা বলা শুরু করে, পরিবেশটা জমে ওঠে।",
       feedbackB: "আপনার গুছানো কথা শুনে টিম একটা পরিষ্কার দিক পায়।",
     },
@@ -95,15 +95,15 @@ const GAME_SCENES: Record<string, { en: GameScene; bn: GameScene }> = {
   q2: {
     en: {
       prompt: "You receive a new piece of equipment or a display kit that comes in separate parts, and you need it ready in an hour. How do you usually start?",
-      optionA: "Follow the manual step by step and test each piece as I go.",
-      optionB: "Lay out the parts, picture the big look, and try a fresh way to put it together.",
+      optionA: "Check the instructions carefully and fit each piece together step by step, testing as I go.",
+      optionB: "Look at the big picture first, imagine how it should look, and try a creative way to assemble it.",
       feedbackA: "Everything fits together cleanly without any missed steps.",
       feedbackB: "You come up with a creative setup that stands out right away.",
     },
     bn: {
       prompt: "ধরুন নতুন কোনো যন্ত্র বা স্টল সাজানোর জিনিসপত্র আলাদা আলাদা পার্টে এসেছে, আর এক ঘণ্টার মধ্যে সেটা সেট করতে হবে। আপনি সাধারণত কীভাবে শুরু করেন?",
-      optionA: "গাইড দেখে নিয়ম মেনে একটার পর একটা অংশ ঠিকভাবে জোড়া দিই।",
-      optionB: "জিনিসগুলো দেখে নিজের মতো নতুন কোনো ডিজাইনে সাজানোর চেষ্টা করি।",
+      optionA: "আগে গাইড বা নিয়মটা ভালোভাবে দেখে একটার পর একটা অংশ পরীক্ষা করে ঠিকঠাক জোড়া দিই।",
+      optionB: "সব অংশ একসাথে দেখে পুরো জিনিসটা কেমন লাগবে তা ভাবি, তারপর নিজের মতো নতুনভাবে সাজাই।",
       feedbackA: "একটুও ভুল না করে সুন্দরভাবে স্টলটা তৈরি হয়ে যায়।",
       feedbackB: "একদম নতুন ও ব্যতিক্রমী একটা স্টল তৈরি হয়।",
     },
@@ -111,15 +111,15 @@ const GAME_SCENES: Record<string, { en: GameScene; bn: GameScene }> = {
   q3: {
     en: {
       prompt: "A teammate missed an important deadline and is clearly stressed—he looks like he's about to give up. Before anything else, what do you focus on first?",
-      optionA: "Sit down, listen to what's going on, and help him feel steady again.",
-      optionB: "Reorganize the task list right away so the rest of the work keeps moving.",
+      optionA: "Pull up a chair, hear him out, and reassure him so he doesn't feel alone in this.",
+      optionB: "Sort out what's left on the task list right away so the team's progress doesn't stall.",
       feedbackA: "He feels heard and regains the confidence to get back on track.",
       feedbackB: "The bottleneck clears quickly and the team stays on schedule.",
     },
     bn: {
       prompt: "টিমের একজন তার জরুরি কাজটা সময়মতো শেষ করতে পারেনি, আর তা নিয়ে খুব চাপ ও হতাশায় আছে। এমন সময় আপনার মাথায় সবার আগে কী আসে?",
-      optionA: "আগে ওর পাশে বসে কথা শুনি, ভরসা দিই যাতে ও সাহস ফিরে পায়।",
-      optionB: "কাজের তালিকাটা নতুন করে ভাগ করে দিই, যাতে টিমের কাজ আটকে না থাকে।",
+      optionA: "আগে ওর পাশে বসে মন দিয়ে কথা শুনি, ভরসা দিই যাতে ও একা বোধ না করে আর সাহস ফিরে পায়।",
+      optionB: "কাজ যেন আটকে না থাকে, সেজন্য বাকি কাজগুলো কীভাবে দ্রুত ভাগ করে শেষ করা যায় তা ঠিক করি।",
       feedbackA: "পাশে কাউকে পেয়ে ও স্বস্তি পায় এবং আবার কাজে মন দেয়।",
       feedbackB: "জট খুলে যায় এবং টিমের কাজ ঠিকমতো চলতে থাকে।",
     },
@@ -127,15 +127,15 @@ const GAME_SCENES: Record<string, { en: GameScene; bn: GameScene }> = {
   q4: {
     en: {
       prompt: "A big event or group deadline is just two days away, and there are still plenty of loose ends to tie up. How do you prefer to organize the remaining work?",
-      optionA: "Write down a clear schedule with owners and exact deadlines for every task.",
-      optionB: "Keep the main goal in mind and stay flexible so we can adapt as things come up.",
+      optionA: "Lay out a clear checklist with who is doing what and by what exact time.",
+      optionB: "Agree on the main priorities and stay flexible so we can adjust as things unfold.",
       feedbackA: "Everyone knows exactly what they owe and when it's due.",
       feedbackB: "The team handles last-minute surprises without feeling boxed in.",
     },
     bn: {
       prompt: "বড় কোনো পরীক্ষা, প্রজেক্ট বা অনুষ্ঠানের আর মাত্র দুই দিন বাকি, এখনো অনেক কাজ এলোমেলো হয়ে আছে। বাকি কাজগুলো কীভাবে সামলানো আপনার কাছে বেশি স্বস্তির?",
-      optionA: "কে কোন কাজ কবে শেষ করবে, তার একটা পরিষ্কার লিস্ট আর সময় ঠিক করে নিই।",
-      optionB: "মূল লক্ষ্যটা ঠিক রেখে, কাজের অবস্থা বুঝে যখন যা দরকার সেভাবে সামলাই।",
+      optionA: "কে কোন কাজটা কখন শেষ করবে, তার একটা স্পষ্ট লিস্ট আর সময় বেঁধে দিয়ে এগোতে চাই।",
+      optionB: "মূল কাজগুলো মাথায় রেখে পরিস্থিতি বুঝে যখন যেটা জরুরি মনে হয়, সেভাবেই সামলে নিই।",
       feedbackA: "কোন কাজের পর কোন কাজ—সবাই তা আগে থেকেই পরিষ্কার জানে।",
       feedbackB: "হঠাৎ কিছু বদলালেও টিম সহজেই মানিয়ে নিতে পারে।",
     },
@@ -143,15 +143,15 @@ const GAME_SCENES: Record<string, { en: GameScene; bn: GameScene }> = {
   q5: {
     en: {
       prompt: "You need to come up with a solid plan or fresh concept within an hour. What kind of environment helps you think your best?",
-      optionA: "A quiet spot by myself where I can think it through before sharing.",
-      optionB: "A lively table where we can bounce ideas off each other out loud.",
+      optionA: "A quiet corner on my own where I can think deeply without interruptions before sharing.",
+      optionB: "Sitting with a few people, talking things out loud, and building on each other's sparks.",
       feedbackA: "Uninterrupted focus lets you shape a clear, well-thought-out plan.",
       feedbackB: "Talking things through sparks new angles you wouldn't have hit alone.",
     },
     bn: {
       prompt: "এক ঘণ্টার মধ্যে একটা ভালো পরিকল্পনা বা নতুন কোনো আইডিয়া বের করতে হবে। কেমন পরিবেশে আপনার মাথা সবচেয়ে ভালো কাজ করে?",
-      optionA: "নিরিবিলি জায়গায় একা বসে ভেবে নিই, তারপর সবার সাথে শেয়ার করি।",
-      optionB: "টিমের সবার সাথে বসে কথা বলতে বলতেই আইডিয়াটা দাঁড় করাই।",
+      optionA: "নিরিবিলি জায়গায় একা বসে ঠান্ডা মাথায় ভেবে নিই, তারপর গুছিয়ে সবার সামনে বলি।",
+      optionB: "টিমের কয়েকজনের সাথে বসে খোলামেলা কথা বলতে বলতেই একের পর এক আইডিয়া বের করি।",
       feedbackA: "কারো বিরক্তি ছাড়াই দারুণ একটা পরিষ্কার আইডিয়া বের হয়।",
       feedbackB: "সবার কথার মাঝে একের পর এক নতুন আইডিয়া চলে আসে।",
     },
@@ -159,15 +159,15 @@ const GAME_SCENES: Record<string, { en: GameScene; bn: GameScene }> = {
   q6: {
     en: {
       prompt: "Someone in charge asks you to pitch an idea for a big project—you can either try something completely original that hasn't been tested, or refine a reliable approach that's worked before. Which pulls you in more?",
-      optionA: "Take a chance on the bold, untested idea—even if it might flop.",
-      optionB: "Go with the proven approach and polish it until it runs smoothly.",
+      optionA: "Pitch the bold, original idea—even with the risk, exploring something new excites me.",
+      optionB: "Go with the proven method and polish every detail so we know it'll deliver.",
       feedbackA: "The fresh possibility energizes everyone in the room.",
       feedbackB: "You deliver something dependable that people can count on.",
     },
     bn: {
       prompt: "বড় কোনো কাজের দায়িত্ব পেয়েছেন—এখানে দুটো পথ আছে: একদম নতুন ও ব্যতিক্রমী কিছু পরীক্ষা করা (যেখানে কিছুটা ঝুঁকি আছে), নাকি আগে সফল হয়েছে এমন কোনো পদ্ধতিকে আরও নিখুঁতভাবে করা। কোনটা আপনাকে বেশি টানে?",
-      optionA: "রিস্ক থাকলেও নতুন আইডিয়াটা নিয়েই কাজ করি।",
-      optionB: "আগে সফল হয়েছে এমন একটা আইডিয়া নিয়েই সেটাকে সেরা করে তুলি।",
+      optionA: "কিছুটা রিস্ক থাকলেও একদম নতুন ও আলাদা কিছু করে দেখার রোমাঞ্চটাই আমাকে বেশি টানে।",
+      optionB: "আগে যেটা সফল হয়েছে সেটাকেই আরও সুন্দর ও নিখুঁতভাবে করার দিকেই আমার ভরসা বেশি।",
       feedbackA: "নতুন কিছু করার রোমাঞ্চে পুরো টিম দারুণ উৎসাহ পায়।",
       feedbackB: "নিশ্চিত ও নিরাপদ একটা আয়োজন তৈরি হয়।",
     },
@@ -175,15 +175,15 @@ const GAME_SCENES: Record<string, { en: GameScene; bn: GameScene }> = {
   q7: {
     en: {
       prompt: "You're helping pick between two vendors who are nearly equal. One has slightly better numbers and past results, while the team feels much more comfortable working with the other. How do you make the call?",
-      optionA: "Go with the vendor backed by stronger facts and results.",
-      optionB: "Go with the vendor the team trusts and connects with best.",
+      optionA: "Pick the one with stronger track record and numbers—facts give us the safest footing.",
+      optionB: "Pick the one the team genuinely trusts—good chemistry makes the whole work smoother.",
       feedbackA: "Your choice is easy to justify with clear evidence.",
       feedbackB: "Everyone feels invested in the decision and works happily.",
     },
     bn: {
       prompt: "দুটো অপশন বা ভেন্ডরের মধ্যে একটা বেছে নিতে হবে। একজনের আগের কাজের রেকর্ড ও হিসাব-নিকাশ একটু ভালো, কিন্তু টিমের সবাই অন্যজনের সাথে কাজ করে বেশি স্বস্তি পায়। আপনি কোন দিকে ঝুঁকবেন?",
-      optionA: "যার কাজের রেকর্ড ও প্রমাণ বেশি শক্ত, তাকেই বেছে নিই।",
-      optionB: "টিমের সবার যার ওপর ভরসা বেশি, তাকেই নিই।",
+      optionA: "যার আগের রেকর্ড আর কাজের প্রমাণ বেশি শক্ত, তাকেই নিই—কারণ হিসাব আর তথ্যই আসল।",
+      optionB: "টিমের সবাই যার ওপর ভরসা পায় তাকেই নিই—মানুষের সাথে বোঝাপড়া ভালো থাকলে কাজও ভালো হয়।",
       feedbackA: "সিদ্ধান্তের পেছনে শক্ত যুক্তি থাকায় সবাইকে বোঝানো সহজ হয়।",
       feedbackB: "টিমের সবাই মন থেকে সিদ্ধান্তটা মেনে নিয়ে কাজ করে।",
     },
@@ -191,15 +191,15 @@ const GAME_SCENES: Record<string, { en: GameScene; bn: GameScene }> = {
   q8: {
     en: {
       prompt: "You're organizing an outdoor gathering, and the weather forecast keeps flipping between sun and rain every few hours. How do you handle the uncertainty?",
-      optionA: "Keep a few flexible options open and decide once the sky is clearer.",
-      optionB: "Lock in one solid backup plan right now so everyone knows what to prepare.",
+      optionA: "Keep two or three options open and wait until closer to the time before locking one in.",
+      optionB: "Pick one clear backup plan right now and get everything ready so we aren't scrambling later.",
       feedbackA: "You stay nimble and can pivot smoothly with the latest update.",
       feedbackB: "No one is left guessing—the backup setup is ready to go.",
     },
     bn: {
       prompt: "বাইরে কোনো অনুষ্ঠানের আয়োজন করছেন, কিন্তু আবহাওয়ার কোনো ঠিক নেই—কখনো রোদ, কখনো মেঘ করছে। এই অনিশ্চিত অবস্থায় আপনি কীভাবে প্ল্যান করেন?",
-      optionA: "আবহাওয়া পুরোপুরি বোঝা না যাওয়া পর্যন্ত কয়েকটা অপশন হাতে রাখি।",
-      optionB: "এখনই একটা বিকল্প জায়গা ঠিক করে সেটার জন্য পুরো প্রস্তুতি নিয়ে নিই।",
+      optionA: "আবহাওয়া পুরোপুরি বোঝা না যাওয়া পর্যন্ত কয়েকটা অপশন হাতে রাখি, অবস্থা বুঝে সিদ্ধান্ত নেব।",
+      optionB: "অনিশ্চয়তা না রেখে এখনই একটা বিকল্প জায়গা চূড়ান্ত করে সেটার পুরো প্রস্তুতি নিয়ে রাখি।",
       feedbackA: "শেষ মুহূর্তে আবহাওয়া বদলালেও সহজেই অন্য প্ল্যানে যাওয়া যায়।",
       feedbackB: "সবাই নিশ্চিত থাকে এবং বিকল্প প্রস্তুতিটা ঠিকঠাক হয়ে যায়।",
     },
@@ -207,15 +207,15 @@ const GAME_SCENES: Record<string, { en: GameScene; bn: GameScene }> = {
   q9: {
     en: {
       prompt: "Your group has been staring at a problem for twenty minutes and nobody has a good answer yet—the energy in the room is flat. How do you help get things moving again?",
-      optionA: "Throw the problem open and get everyone tossing out quick ideas out loud.",
-      optionB: "Give everyone five quiet minutes to jot down thoughts before discussing.",
+      optionA: "Open the floor and encourage everyone to toss out quick ideas without overthinking.",
+      optionB: "Ask everyone to take five quiet minutes to jot down their own thoughts first, then share.",
       feedbackA: "The back-and-forth chatter quickly sparks new possibilities.",
       feedbackB: "A few minutes of quiet focus brings out thoughtful, solid ideas.",
     },
     bn: {
       prompt: "দলের সবাই মিলে অনেকক্ষণ ধরে একটা সমস্যা নিয়ে ভাবছেন, কিন্তু কোনো সমাধান আসছে না—সবাই কেমন ঝিমিয়ে পড়েছে। এই জট খুলতে আপনি কী করবেন?",
-      optionA: "সবাইকে নিয়ে খোলামেলা কথা বলি, যার মাথায় যা আসে তা-ই বলতে বলি।",
-      optionB: "সবাইকে চুপচাপ কিছুক্ষণ ভেবে খাতায় লিখতে দিই, তারপর শুনি।",
+      optionA: "সবাইকে খোলামেলা কথা বলতে বলি—যার মাথায় যা আসছে, ভুল-শুদ্ধ না ভেবেই বলতে দিই।",
+      optionB: "সবাইকে ৫ মিনিট চুপচাপ নিজের মতো ভেবে খাতায় লিখে নিতে বলি, তারপর সবারটা শুনি।",
       feedbackA: "কথাবার্তার মধ্যেই একসাথে অনেকগুলো নতুন আইডিয়া বের হয়ে আসে।",
       feedbackB: "শান্তভাবে ভাবার কারণে বেশ কিছু গোছানো ও ভালো আইডিয়া আসে।",
     },
@@ -223,15 +223,15 @@ const GAME_SCENES: Record<string, { en: GameScene; bn: GameScene }> = {
   q10: {
     en: {
       prompt: "You're handed a task where the instructions are vague and the person who assigned it isn't available to clarify. Where do you look first to figure out your next step?",
-      optionA: "Start with the concrete facts, past examples, and details already on hand.",
-      optionB: "Step back and imagine the bigger goal they're hoping to achieve.",
+      optionA: "Look closely at the concrete facts, past examples, and details I already have.",
+      optionB: "Step back, connect the dots, and imagine the bigger outcome they're aiming for.",
       feedbackA: "You build steady momentum from what's already clear and real.",
       feedbackB: "You spot a fresh direction that connects the dots.",
     },
     bn: {
       prompt: "আপনাকে এমন একটা কাজ দেওয়া হলো যার নির্দেশনা পুরোপুরি পরিষ্কার নয়, আর যিনি কাজ দিয়েছেন তাকেও এখন পাওয়া যাচ্ছে না। এমন অবস্থায় আপনি কীভাবে এগোবেন?",
-      optionA: "আমাদের হাতে যেসব স্পষ্ট তথ্য আছে, সেগুলো থেকেই কাজ শুরু করি।",
-      optionB: "যিনি কাজ দিয়েছেন তিনি আসলে বড় পরিসরে কী চাচ্ছেন, সেটা ভেবে নতুন একটা দিক খুঁজি।",
+      optionA: "হাতে থাকা বাস্তব তথ্য, আগের উদাহরণ আর স্পষ্ট পয়েন্টগুলো ধরেই শুরু করি।",
+      optionB: "পুরো বিষয়টা বড় পরিসরে ভাবি—যিনি কাজ দিয়েছেন তিনি আসলে কী চান তা অনুমান করে এগোই।",
       feedbackA: "কাজ শুরু করার মতো একটা বাস্তব ও পরিষ্কার জায়গা পাওয়া যায়।",
       feedbackB: "প্রজেক্টের জন্য একদম নতুন ও সম্ভাবনাময় একটা পথ বের হয়।",
     },
@@ -239,15 +239,15 @@ const GAME_SCENES: Record<string, { en: GameScene; bn: GameScene }> = {
   q11: {
     en: {
       prompt: "A project's budget just got cut, and the simplest way to save money is to drop a small segment that a hardworking group spent weeks preparing. How do you handle a tough trade-off like this?",
-      optionA: "Look for small savings elsewhere so that group's effort isn't wasted.",
-      optionB: "Make the tough cut so the rest of the project stays financially safe.",
+      optionA: "Trim small amounts from other areas so that hardworking group's effort stays intact.",
+      optionB: "Make the tough cut right there so the overall project stays financially safe.",
       feedbackA: "The group feels valued and trust across the team grows stronger.",
       feedbackB: "The budget holds together and the main plan stays on track.",
     },
     bn: {
       prompt: "হঠাৎ বাজেট কমে যাওয়ায় একটা অংশ বাদ দিতে হচ্ছে। সবচেয়ে সহজ উপায় হলো এমন একটা সেগমেন্ট বাদ দেওয়া, যেটা নিয়ে একটা পরিশ্রমী দল অনেক দিন ধরে কষ্ট করেছে। এমন কঠিন পরিস্থিতিতে আপনি কী করবেন?",
-      optionA: "অন্যান্য জায়গা থেকে অল্প অল্প খরচ কমিয়ে ওদের অংশটা রাখার চেষ্টা করি।",
-      optionB: "বাকি পুরো অনুষ্ঠান বাঁচাতে কঠিন হলেও ওই সেগমেন্টটা বাদ দিই।",
+      optionA: "অন্যান্য খাত থেকে অল্প অল্প খরচ বাঁচিয়ে ওদের কষ্টের অংশটা রাখার সর্বোচ্চ চেষ্টা করি।",
+      optionB: "কষ্ট হলেও বাস্তবতা মেনে ওই সেগমেন্টটা বাদ দিই, যাতে পুরো বাজেট নিরাপদ থাকে।",
       feedbackA: "টিমটা থেকে যায় এবং সবার মধ্যে পারস্পরিক বিশ্বাস আরও বাড়ে।",
       feedbackB: "বাজেট সামলে নেওয়া যায় এবং মূল অনুষ্ঠানটা ঠিকমতো চলে।",
     },
@@ -255,15 +255,15 @@ const GAME_SCENES: Record<string, { en: GameScene; bn: GameScene }> = {
   q12: {
     en: {
       prompt: "It's a busy week with a dozen moving parts—errands, calls, and deadlines all landing at once. What's your natural way of keeping up with everything?",
-      optionA: "Set daily checkpoints and stick to a regular routine each morning.",
-      optionB: "Keep reshuffling my priorities as new requests pop up.",
+      optionA: "Break the week into daily checkpoints and check in at the same time each day.",
+      optionB: "Stay agile and keep shifting my focus to whatever feels most urgent in the moment.",
       feedbackA: "Steady check-ins keep every piece visible and under control.",
       feedbackB: "You stay responsive to whatever needs attention right now.",
     },
     bn: {
       prompt: "সপ্তাহজুড়ে অনেকগুলো কাজ একসাথে জমে গেছে—ফোন কল, দৌড়ঝাঁপ আর ডেডলাইন সব একসাথে। এত চাপের মধ্যে আপনি সাধারণত কীভাবে সব সামলান?",
-      optionA: "প্রতিদিনের কাজ ভাগ করে সময় বেঁধে দিই আর প্রতিদিন একই সময়ে মিটিং করি।",
-      optionB: "যখন যে কাজটা বেশি জরুরি হয়ে পড়ে, সেটা আগে করে ফেলি।",
+      optionA: "প্রতিদিনের কাজ ভাগ করে ডেডলাইন ঠিক করি আর নিয়ম করে প্রতিদিন একই সময়ে আপডেট নিই।",
+      optionB: "বাঁধাধরা নিয়মে না থেকে যখন যে কাজটা সবচেয়ে জরুরি মনে হয়, সেটা আগে সেরে ফেলি।",
       feedbackA: "কতটুকু কাজ হলো তা সবাই প্রতিদিন পরিষ্কার বুঝতে পারে।",
       feedbackB: "সময়ের সবচেয়ে জরুরি কাজগুলোতে পুরো মনোযোগ দেওয়া যায়।",
     },
@@ -271,15 +271,15 @@ const GAME_SCENES: Record<string, { en: GameScene; bn: GameScene }> = {
   q13: {
     en: {
       prompt: "You walk into a workshop or social gathering where you barely know anyone, and small groups are already chatting around the room. What do you usually do in the first few minutes?",
-      optionA: "Hang back for a bit to read the room before joining a conversation.",
-      optionB: "Walk right up to the nearest group and introduce myself.",
+      optionA: "Take a quiet moment to observe the room and ease into a conversation that feels right.",
+      optionB: "Walk up to the nearest group, introduce myself, and start chatting right away.",
       feedbackA: "You get a feel for the vibe and find a conversation that clicks.",
       feedbackB: "You break the ice quickly and make new connections.",
     },
     bn: {
       prompt: "এমন একটা অনুষ্ঠান বা কর্মশালায় গেলেন যেখানে প্রায় কাউকেই চেনেন না—চারপাশে ছোট ছোট দলে সবাই গল্প করছে। ঢোকার পর প্রথম কয়েক মিনিট আপনি সাধারণত কী করেন?",
-      optionA: "আগে কিছুক্ষণ সবার কথাবার্তা দেখি, তারপর সুবিধামতো কারো সাথে কথা বলি।",
-      optionB: "সাথে সাথেই পাশের কয়েকজনের সাথে নিজে গিয়ে পরিচিত হয়ে নিই।",
+      optionA: "আগে কিছুক্ষণ চুপচাপ পরিবেশটা দেখি, তারপর সুবিধামতো কারো সাথে গিয়ে কথা শুরু করি।",
+      optionB: "সংকোচ না করে পাশের কোনো দলের কাছে গিয়ে নিজে থেকেই পরিচিত হয়ে আড্ডায় যোগ দিই।",
       feedbackA: "কথা বলার আগেই পরিবেশটা কেমন তা সহজেই বুঝে নেন।",
       feedbackB: "খুব দ্রুত নতুন মানুষদের সাথে পরিচিত হয়ে আড্ডায় মিশে যান।",
     },
@@ -287,15 +287,15 @@ const GAME_SCENES: Record<string, { en: GameScene; bn: GameScene }> = {
   q14: {
     en: {
       prompt: "After an event or project, you have a stack of mixed feedback from people and only ten minutes to decide what to improve. What catches your eye first?",
-      optionA: "Look for hidden patterns and what people might want next time.",
-      optionB: "Spot the most frequent specific complaint and fix that first.",
+      optionA: "Look for the deeper pattern behind the comments and what people might want next time.",
+      optionB: "Find the most repeated, concrete problem people ran into and fix that first.",
       feedbackA: "You uncover a bigger insight that shapes future plans.",
       feedbackB: "You solve the most obvious issue people ran into right away.",
     },
     bn: {
       prompt: "কোনো কাজ শেষে মানুষের কাছ থেকে অনেক ধরনের মতামত এসেছে, আর আপনার হাতে ১০ মিনিট সময় আছে পরের ধাপ ঠিক করার। আপনি প্রথমে কীসের দিকে নজর দেবেন?",
-      optionA: "কথাগুলোর ভেতরের মূল ভাব বুঝে সামনে ওরা কী চাইতে পারে তা ভাবি।",
-      optionB: "সবচেয়ে বেশি মানুষ যে সমস্যাটার কথা বলেছে, সেটা আগে ঠিক করি।",
+      optionA: "মন্তব্যগুলোর ভেতরের মিল খুঁজে বের করি—মানুষ আসলে সামনে কী চাইতে পারে তা ভাবি।",
+      optionB: "সবচেয়ে বেশি মানুষ যে স্পষ্ট সমস্যাটার কথা বলেছে, সেটা ধরে আগে সমাধান করি।",
       feedbackA: "ভবিষ্যতের জন্য দারুণ কাজের একটা আইডিয়া পেয়ে যান।",
       feedbackB: "অতিথিদের সবচেয়ে বড় অভিযোগটা দ্রুত দূর হয়।",
     },
@@ -303,15 +303,15 @@ const GAME_SCENES: Record<string, { en: GameScene; bn: GameScene }> = {
   q15: {
     en: {
       prompt: "A friend or teammate asks you to review their practice run before the real thing, and you spot several clear mistakes that need fixing. How do you bring them up?",
-      optionA: "Point out each mistake directly and list how to fix it.",
-      optionB: "Highlight what's already working well first, then work through the fixes together.",
+      optionA: "Be straightforward—point out each mistake clearly so we can fix them fast.",
+      optionB: "Start with what they did well so they stay encouraged, then gently work through the fixes.",
       feedbackA: "The issues are crystal clear and get fixed right away.",
       feedbackB: "Your teammate stays encouraged while making the work better.",
     },
     bn: {
       prompt: "একজন বন্ধু বা টিমমেট তার প্রেজেন্টেশন বা কাজের রিহার্সেল দেখিয়ে আপনার মতামত চাইল, আর আপনি সেখানে বেশ কিছু স্পষ্ট ভুল দেখতে পেলেন। আপনি কথাগুলো কীভাবে বলবেন?",
-      optionA: "কোথায় কোথায় ভুল আছে তা সরাসরি বলে ঠিক করার লিস্ট করে দিই।",
-      optionB: "আগে ভালো দিকগুলোর প্রশংসা করি, তারপর একসাথে ভুলগুলো ঠিক করি।",
+      optionA: "ভণিতা না করে সরাসরি কোথায় কী ভুল হয়েছে তা বলে দিই, যেন দ্রুত ঠিক করা যায়।",
+      optionB: "আগে তার ভালো দিকগুলোর প্রশংসা করে মন ভালো রাখি, তারপর একসাথে ভুলগুলো ঠিক করি।",
       feedbackA: "ভুলগুলো পরিষ্কার হয়ে যায় এবং দ্রুত ঠিক করা সম্ভব হয়।",
       feedbackB: "টিমের বন্ধু মন খারাপ না করে উৎসাহ নিয়ে কাজটা আরও ভালো করে।",
     },
@@ -319,15 +319,15 @@ const GAME_SCENES: Record<string, { en: GameScene; bn: GameScene }> = {
   q16: {
     en: {
       prompt: "Right before an event is about to start, you find out the main room or stage is unavailable due to a technical issue. What is your gut reaction?",
-      optionA: "Get energized by the twist and improvise a fresh setup somewhere else.",
-      optionB: "Switch straight to the prepared backup plan closest to the original setup.",
+      optionA: "Feel a spark of energy from the surprise and quickly improvise a fresh setup elsewhere.",
+      optionB: "Stay calm and switch straight to the backup plan we already prepared for this.",
       feedbackA: "Your quick improvisation turns a setback into a highlight.",
       feedbackB: "Careful prep keeps everything calm and right on time.",
     },
     bn: {
       prompt: "অনুষ্ঠান বা প্রেজেন্টেশন শুরুর ঠিক এক ঘণ্টা আগে হঠাৎ জানা গেল মূল জায়গাটা যান্ত্রিক সমস্যার কারণে ব্যবহার করা যাবে না। এমন মুহূর্তে আপনার প্রথম প্রতিক্রিয়া কী হয়?",
-      optionA: "তখনই অন্য একটা জায়গায় নতুনভাবে দারুণ কিছু সাজিয়ে ফেলি।",
-      optionB: "আগে থেকে ঠিক করে রাখা বিকল্প স্টেজেই মূল প্ল্যান অনুযায়ী অনুষ্ঠান করি।",
+      optionA: "ঘাবড়ে না গিয়ে উল্টো উত্তেজনা লাগে—তখনই অন্য জায়গায় নতুনভাবে কিছু সাজিয়ে ফেলি।",
+      optionB: "ঝুঁকি না নিয়ে আগে থেকে ঠিক করে রাখা বিকল্প প্ল্যান অনুযায়ী শান্তভাবে কাজ শুরু করি।",
       feedbackA: "হঠাৎ এই পরিবর্তনটাই অনুষ্ঠানের সবচেয়ে মজার অংশ হয়ে যায়।",
       feedbackB: "আগের প্রস্তুতি থাকায় কোনো ঝামেলা ছাড়াই ঠিক সময়ে অনুষ্ঠান শুরু হয়।",
     },
@@ -335,15 +335,15 @@ const GAME_SCENES: Record<string, { en: GameScene; bn: GameScene }> = {
   q17: {
     en: {
       prompt: "You arrive a bit early at a campus or community event where guests are already trickling in at the door, and you also have a few things to set up at your table. What feels most natural?",
-      optionA: "Walk over with a smile, welcome the guests, and start chatting right away.",
-      optionB: "Give a polite nod and stay focused on getting my own table ready first.",
+      optionA: "Leave the table for a minute, walk up with a warm smile, and welcome the new faces.",
+      optionB: "Give a polite nod from where I am and finish setting up my own table cleanly first.",
       feedbackA: "People feel comfortable right away and the room warms up.",
       feedbackB: "Your setup is finished smoothly without any distraction.",
     },
     bn: {
       prompt: "কোনো অনুষ্ঠানে একটু আগেই পৌঁছে গেছেন—দরজায় নতুন অতিথিরা আসা শুরু করেছে, আবার নিজের টেবিলের কাজও কিছুটা বাকি। এমন সময় আপনার কাছে কোনটা বেশি স্বাভাবিক লাগে?",
-      optionA: "হাসিমুখে এগিয়ে গিয়ে নতুন মানুষগুলোর সাথে কথা বলা শুরু করি।",
-      optionB: "ভদ্রভাবে সালাম দিয়ে আগে নিজের টেবিলের কাজটা মন দিয়ে শেষ করি।",
+      optionA: "কাজ একটু রেখে হাসিমুখে এগিয়ে যাই, নতুন আসা মানুষগুলোর সাথে পরিচিত হয়ে কথা বলি।",
+      optionB: "নিজের জায়গা থেকেই ভদ্রভাবে সালাম দিই, তারপর আগে টেবিলের কাজটা মন দিয়ে গুছিয়ে নিই।",
       feedbackA: "অতিথিরা সহজেই মিশে যায় আর পরিবেশটা জমে ওঠে।",
       feedbackB: "কোনো ঝামেলা ছাড়াই আপনার কাজ সময়মতো শেষ হয়।",
     },
@@ -351,15 +351,15 @@ const GAME_SCENES: Record<string, { en: GameScene; bn: GameScene }> = {
   q18: {
     en: {
       prompt: "You're put in charge of setting up a welcome desk or booth from scratch. You have a tried-and-tested layout from last year, plus an idea for a totally new design. Which do you trust more?",
-      optionA: "Stick with the proven layout that already worked well last time.",
-      optionB: "Try the fresh, untested layout to see if we can make it even better.",
+      optionA: "Go with last year's proven layout—we already know how well it works in practice.",
+      optionB: "Experiment with the fresh layout—trying something original might turn out even better.",
       feedbackA: "Everything goes up reliably with zero surprises.",
       feedbackB: "Your bold layout catches everyone's eye right away.",
     },
     bn: {
       prompt: "একটা ওয়েলকাম ডেস্ক বা বুথ সাজানোর দায়িত্ব পেলেন। হাতে আগের বছরের পরীক্ষিত একটা ডিজাইন আছে, আবার একদম নতুন একটা ডিজাইনের আইডিয়াও মাথায় ঘুরছে। কোনটার ওপর বেশি ভরসা করবেন?",
-      optionA: "আগের বার যেভাবে ভালো কাজ হয়েছিল, সেই পরীক্ষিত নিয়ম মেনেই সাজাই।",
-      optionB: "নতুন কিছু করে দেখি—আগে কখনো করিনি এমন স্টাইলে সাজাই।",
+      optionA: "আগের বার যেভাবে ভালো ফল মিলেছে, সেই পরীক্ষিত ডিজাইন ধরেই সাজাই—এটাই নিরাপদ।",
+      optionB: "নতুন আইডিয়াটা ট্রাই করে দেখি—আগে না করা নতুন স্টাইলটা হয়তো আরও ভালো লাগবে।",
       feedbackA: "কোনো ঝুঁকি ছাড়াই বুথটা সুন্দর ও মজবুতভাবে তৈরি হয়।",
       feedbackB: "নতুন ধরনের সাজসজ্জা সবার নজর কাড়ে।",
     },
@@ -367,15 +367,15 @@ const GAME_SCENES: Record<string, { en: GameScene; bn: GameScene }> = {
   q19: {
     en: {
       prompt: "Two friends on your team are arguing over the color theme for a project—both are getting frustrated and taking it personally. When you step in, what matters most to you?",
-      optionA: "Listen to both of them and smooth things over so nobody feels left out.",
-      optionB: "Look at the project's goal and pick whichever option objectively fits best.",
+      optionA: "Hear both of them out and calm the tension so nobody walks away feeling hurt.",
+      optionB: "Compare both options against the project's theme and pick what objectively looks best.",
       feedbackA: "The tension melts away and both friends get back to working together.",
       feedbackB: "A clear, fair choice settles the debate and moves things forward.",
     },
     bn: {
       prompt: "কাজের ডিজাইন বা রঙ নিয়ে দলের দুজন বন্ধু তর্কে জড়িয়ে পড়েছে, দুজনেরই মন খারাপ হওয়ার অবস্থা। আপনি মাঝখানে এলে আপনার কাছে কোনটা বেশি জরুরি মনে হয়?",
-      optionA: "দুজনের কথাই মন দিয়ে শুনে মিলমিশ করে দেওয়া, যাতে সম্পর্কটা নষ্ট না হয়।",
-      optionB: "কার কথা কে কী ভাববে তা না দেখে কাজের সাথে যেটা সবচেয়ে মানায় সেটাই বেছে নেওয়া।",
+      optionA: "দুজনের কথাই মন দিয়ে শুনে মাঝামাঝি একটা সমাধান করি, যাতে কারো মনে কষ্ট না থাকে।",
+      optionB: "কার মন খারাপ হবে তা না ভেবে প্রজেক্টের থিমের সাথে যেটা সবচেয়ে ভালো মানায় সেটাই নিই।",
       feedbackA: "মনোমালিন্য কমে যায় এবং দুজনেই আবার খুশি মনে একসাথে কাজ শুরু করে।",
       feedbackB: "দ্রুত সঠিক সিদ্ধান্ত হয় এবং কাজটা দারুণ দেখায়।",
     },
@@ -383,15 +383,15 @@ const GAME_SCENES: Record<string, { en: GameScene; bn: GameScene }> = {
   q20: {
     en: {
       prompt: "Everyone is taking a tea break, and your friends are calling you over to relax—but you still have three small items left on your to-do list. What do you usually do?",
-      optionA: "Finish those three items first so I can sit down with a completely clear head.",
-      optionB: "Join them for tea now and wrap up the small tasks once I'm back.",
+      optionA: "Knock out those last three items first so I can truly relax without them hanging over me.",
+      optionB: "Grab tea with everyone now and come back refreshed to wrap up the small tasks later.",
       feedbackA: "With everything crossed off, your break feels truly relaxing.",
       feedbackB: "A quick breather recharges you to knock out the rest easily.",
     },
     bn: {
       prompt: "কাজের মাঝে চা-নাস্তার বিরতি হয়েছে, বন্ধুরা সবাই ডাকছে—কিন্তু আপনার লিস্টের ছোট দু-তিনটা কাজ এখনো বাকি। এমন সময় আপনি সাধারণত কী করেন?",
-      optionA: "আগে বাকি কাজগুলো শেষ করে আসি, তারপর নিশ্চিন্তে আড্ডা দিই।",
-      optionB: "এখন সবার সাথে চা খেয়ে একটু ফ্রেশ হয়ে নিই, পরে এসে বাকি কাজ সেরে ফেলব।",
+      optionA: "মাথায় কাজ ঝুলিয়ে না রেখে আগে বাকি কাজগুলো শেষ করি, তারপর নিশ্চিন্তে আড্ডা দিই।",
+      optionB: "এখন সবার সাথে চা খেয়ে একটু ফ্রেশ হয়ে নিই, পরে ফিরে বাকি ছোট কাজগুলো সেরে ফেলব।",
       feedbackA: "সব কাজ শেষ হওয়ায় বিরতিটা অনেক স্বস্তির হয়।",
       feedbackB: "একটু বিশ্রাম নিয়ে আসায় বাকি কাজগুলো সহজেই শেষ হয়ে যায়।",
     },
@@ -399,15 +399,15 @@ const GAME_SCENES: Record<string, { en: GameScene; bn: GameScene }> = {
   q21: {
     en: {
       prompt: "You've been in a loud, packed room for hours—meeting people, answering questions, and talking nonstop. When you finally get 15 minutes free, what sounds best?",
-      optionA: "Slip out to a quiet bench or balcony alone with a cup of tea to recharge.",
-      optionB: "Stay in the mix and keep chatting with the group to keep the energy up.",
+      optionA: "Step out to a quiet balcony or bench alone with a cup of tea to recharge my battery.",
+      optionB: "Stay right in the crowd and keep chatting—lively company actually keeps me going.",
       feedbackA: "A few quiet minutes by yourself bring your energy right back.",
       feedbackB: "Being around people keeps your momentum going strong.",
     },
     bn: {
       prompt: "টানা কয়েক ঘণ্টা অনেক মানুষের ভিড়ে কথাবার্তা আর হইচইয়ের মধ্যে ছিলেন। হঠাৎ ১৫ মিনিট ফাঁকা সময় পেলেন—এই সময়টা কীভাবে কাটাতে আপনার সবচেয়ে ভালো লাগে?",
-      optionA: "ভিড় থেকে বের হয়ে নিরিবিলি একটা জায়গায় একা বসে চা খাই আর নিজেকে একটু সময় দিই।",
-      optionB: "সবার সাথেই থাকি, গল্প-আড্ডা চললে বরং আরও চাঙ্গা লাগে।",
+      optionA: "ভিড় থেকে সরে নিরিবিলি বারান্দা বা বেঞ্চে একা বসে চা খাই আর নিজেকে একটু শান্ত করি।",
+      optionB: "মানুষের মাঝেই থাকি, আরও কিছুক্ষণ গল্প-আড্ডা দিলে বরং আমার ক্লান্তি কেটে যায়।",
       feedbackA: "কিছুক্ষণ একা থাকায় পরের কাজের জন্য নতুন শক্তি ফিরে পান।",
       feedbackB: "সবার সাথে থাকার কারণে আপনার উৎসাহ একটুও কমে না।",
     },
@@ -415,14 +415,14 @@ const GAME_SCENES: Record<string, { en: GameScene; bn: GameScene }> = {
   q22: {
     en: {
       prompt: "You're asked to design an engaging activity or demo for visitors at an exhibition. Which kind of idea gets you more excited to build?",
-      optionA: "An imaginative, futuristic concept that makes people stop and think differently.",
-      optionB: "A practical, hands-on activity that people can jump into and enjoy immediately.",
+      optionA: "An imaginative, big-picture concept that sparks curiosity and makes people think differently.",
+      optionB: "A concrete, hands-on activity that visitors can pick up and enjoy right on the spot.",
       feedbackA: "People walk away talking about your original vision.",
       feedbackB: "Visitors get hooked right away because it's fun and easy to try.",
     },
     bn: {
       prompt: "একটা প্রদর্শনী বা মেলায় অতিথিদের জন্য নতুন কিছু তৈরি করার দায়িত্ব পেলেন। কোন ধরনের কাজ আপনাকে বেশি টানে?",
-      optionA: "ভবিষ্যতের কথা ভেবে একদম নতুন ও ব্যতিক্রমী কোনো ধারণা, যা দেখে মানুষ অবাক হয়ে ভাববে।",
+      optionA: "ভবিষ্যতের কথা ভেবে একদম নতুন ও ব্যতিক্রমী কোনো ধারণা, যা দেখে মানুষ নতুনভাবে ভাববে।",
       optionB: "সহজ, বাস্তব ও হাতেকলমে করার মতো এমন কিছু, যাতে সবাই সাথে সাথেই অংশ নিয়ে মজা পায়।",
       feedbackA: "আপনার নতুন ভাবনা নিয়ে মানুষ অনেক দিন কথা বলবে।",
       feedbackB: "প্রথম থেকেই সবাই খুব আনন্দের সাথে অংশ নেয়।",
@@ -431,15 +431,15 @@ const GAME_SCENES: Record<string, { en: GameScene; bn: GameScene }> = {
   q23: {
     en: {
       prompt: "Your team came up with a favorite idea that everyone is excited about, but when you check the numbers, it's clearly over budget. How do you make the final call?",
-      optionA: "Stick to the math—if the numbers don't work, cut it and protect the budget.",
-      optionB: "Think about how much the team cares about it and look for a gentle compromise.",
+      optionA: "Be honest about the math—if the cost doesn't make sense, drop it to protect the budget.",
+      optionB: "Keep the team's passion in mind and look for a gentle way to scale it down rather than kill it.",
       feedbackA: "The budget stays solid and the whole project stays safe.",
       feedbackB: "Morale stays high and the team finds a creative way to adapt.",
     },
     bn: {
       prompt: "টিমের সবার খুব পছন্দের একটা আইডিয়া ঠিক হয়েছে, সবাই খুব উৎসাহী—কিন্তু হিসাব করে দেখলেন বাজেটে কুলাচ্ছে না। তখন আপনি কীভাবে সিদ্ধান্ত নেবেন?",
-      optionA: "আবেগ না দেখিয়ে হিসাব দেখি—টাকায় না কুলালে শক্ত হয়ে আইডিয়াটা বাদ দিই।",
-      optionB: "সবার মন ভেঙে যাবে ভেবে কীভাবে একটু কমিয়ে-বাড়িয়ে রাখা যায় তার একটা পথ খুঁজি।",
+      optionA: "হিসাব-নিকাশই আসল—খরচে না কুলালে আবেগ সরিয়ে রেখে আইডিয়াটা বাদ দিই।",
+      optionB: "সবার মন ভেঙে না দিয়ে একটু কাটছাঁট করে কীভাবে আইডিয়াটা রাখা যায়, সেই পথ খুঁজি।",
       feedbackA: "বাজেট ঠিক থাকে এবং পুরো প্রজেক্টের হিসাব সুরক্ষিত থাকে।",
       feedbackB: "টিম উৎসাহ হারায় না আর সবাই মিলে সুন্দর একটা মাঝামাঝি পথ বের করে।",
     },
@@ -447,15 +447,15 @@ const GAME_SCENES: Record<string, { en: GameScene; bn: GameScene }> = {
   q24: {
     en: {
       prompt: "Imagine you have a completely free afternoon with no urgent deadlines—just a few personal errands and hobbies waiting. How do you usually spend a day like that?",
-      optionA: "Leave it open and go with whatever feels interesting in the moment.",
-      optionB: "Map out loose time blocks so I finish my errands smoothly without wasting the day.",
+      optionA: "Keep the schedule wide open and just follow whatever mood or interest hits me.",
+      optionB: "Sketch out a simple plan with rough time blocks so the day feels neat and productive.",
       feedbackA: "An unplanned afternoon leads to a refreshing, spontaneous day.",
       feedbackB: "Everything gets done on time and you still have room to unwind.",
     },
     bn: {
       prompt: "ধরুন পুরো একটা বিকেল একদম ফাঁকা—কোনো জরুরি ডেডলাইন নেই, শুধু নিজের কিছু ছোট কাজ আর শখের ব্যাপার আছে। এমন একটা দিন আপনি কীভাবে কাটান?",
-      optionA: "কোনো রুটিন ছাড়াই নিজের মতো ছেড়ে দিই—তখন যেটা করতে ভালো লাগে সেটাই করি।",
-      optionB: "মোটামুটি একটা সময় ভাগ করে নিই, যাতে কাজগুলো ঠিক সময়ে শেষ হয়ে বিকেলটা গুছানো থাকে।",
+      optionA: "কোনো বাঁধাধরা রুটিন না রেখে নিজের মর্জিমতো ছেড়ে দিই—তখন যেটা ভালো লাগে সেটাই করি।",
+      optionB: "মোটামুটি একটা সময় ভাগ করে নিই, যাতে জরুরি কাজগুলো শেষ হয়ে বিকেলটা গুছানো থাকে।",
       feedbackA: "খোলামেলা সময় কাটাতে গিয়ে দিনটা বেশ আনন্দের হয়।",
       feedbackB: "পরিকল্পনা অনুযায়ী কাজগুলো সুন্দরভাবে শেষ হয়ে যায়।",
     },
@@ -463,15 +463,15 @@ const GAME_SCENES: Record<string, { en: GameScene; bn: GameScene }> = {
   q25: {
     en: {
       prompt: "You have an important presentation or report to finish. You can either sit at a busy shared table where teammates are chatting, or take a quiet desk in the corner. Where do you get your best work done?",
-      optionA: "At the lively shared table where we can trade quick reactions.",
-      optionB: "At the quiet desk with headphones where I can focus uninterrupted.",
+      optionA: "At the busy shared table—bouncing quick thoughts off people keeps my energy up.",
+      optionB: "At the quiet corner desk with headphones on so I can dive deep without interruptions.",
       feedbackA: "Live feedback from people around you keeps your work sharp.",
       feedbackB: "Quiet focus lets you polish every detail cleanly.",
     },
     bn: {
       prompt: "জরুরি একটা প্রেজেন্টেশন বা রিপোর্ট তৈরি করতে হবে। সামনে দুটো জায়গা আছে—একদিকে টিমের সবার সাথে বড় টেবিল যেখানে কথাবার্তা চলছে, আরেকদিকে নিরিবিলি কোণের একটা ডেস্ক। কোথায় বসে আপনার কাজ সবচেয়ে ভালো হয়?",
-      optionA: "সবার মাঝখানে বড় টেবিলে—যেখানে কথা বলতে বলতে তাৎক্ষণিক মতামত পাওয়া যায়।",
-      optionB: "শব্দ থেকে দূরে নিরিবিলি কোণের ডেস্কে বসে নিজের মতো মন দিয়ে কাজ করি।",
+      optionA: "সবার মাঝখানে বড় টেবিলেই বসি—কথা বলতে বলতে তাৎক্ষণিক মতামত পেলে কাজটা ভালো জমে।",
+      optionB: "শব্দ থেকে দূরে নিরিবিলি কোণের ডেস্কে হেডফোন দিয়ে একা বসে ডুবে কাজ করতেই ভালো লাগে।",
       feedbackA: "সবার তাৎক্ষণিক কথায় কাজটা আরও প্রাণবন্ত হয়ে ওঠে।",
       feedbackB: "মনোযোগ দিয়ে কাজ করায় প্রতিটি অংশ নিখুঁত হয়।",
     },
@@ -479,15 +479,15 @@ const GAME_SCENES: Record<string, { en: GameScene; bn: GameScene }> = {
   q26: {
     en: {
       prompt: "A printed brochure or document is about to go out, and you're asked to give it one last look. What naturally grabs your attention first?",
-      optionA: "Checking the exact details—dates, room numbers, and small typos.",
-      optionB: "Reading the overall flow to see if the main message feels inspiring.",
+      optionA: "Checking the concrete details—exact dates, room numbers, spelling, and formatting.",
+      optionB: "Reading the overall flow to see if the big message feels clear and inspiring.",
       feedbackA: "You catch a sneaky typo that would have caused confusion.",
       feedbackB: "The whole piece reads smoothly and leaves a strong impression.",
     },
     bn: {
       prompt: "একটা গুরুত্বপূর্ণ ডকুমেন্ট বা অনুষ্ঠানের বুকলেট ছাপাতে যাওয়ার আগে শেষবার দেখার দায়িত্ব পেলেন। চোখ বোলানোর সময় প্রথমে কোনটা আপনার নজরে পড়ে?",
-      optionA: "তারিখ, রুম নম্বর আর বানানের মতো ছোট ছোট খুঁটিনাটি ভুলগুলো ঠিক আছে কি না।",
-      optionB: "পুরো লেখাটা পড়ে মূল কথাটা মানুষের মন ছুঁতে পারছে কি না সেটা দেখা।",
+      optionA: "তারিখ, রুম নম্বর, বানান বা ছোটখাটো তথ্যগুলো ঠিকঠাক আছে কি না সেটাই আগে খুঁজি।",
+      optionB: "পুরো লেখাটা একসাথে পড়ে মূল মেসেজটা কেমন দাঁড়াল আর পড়তে ভালো লাগছে কি না তা দেখি।",
       feedbackA: "ছাপানোর আগেই সময়ের একটা ছোট ভুল আপনার চোখে ধরা পড়ে।",
       feedbackB: "লেখাটা পড়ে সবাই খুব সুন্দর একটা ধারণা পায়।",
     },
@@ -495,15 +495,15 @@ const GAME_SCENES: Record<string, { en: GameScene; bn: GameScene }> = {
   q27: {
     en: {
       prompt: "In the middle of a group study or work session, a teammate who's usually upbeat goes quiet and stares at his notebook looking upset—nobody else seems to notice. What do you do?",
-      optionA: "Walk over gently and check in to see if everything's okay.",
-      optionB: "Give him space to handle it and keep the group's work moving.",
+      optionA: "Walk over quietly and check in on him—making sure he's okay comes before the work.",
+      optionB: "Give him some privacy to sort it out while I keep the group's tasks moving smoothly.",
       feedbackA: "He opens up and feels relieved knowing someone noticed.",
       feedbackB: "The group stays focused and finishes on time without awkwardness.",
     },
     bn: {
       prompt: "গ্রুপ স্টাডি বা কাজের মাঝখানে দেখলেন টিমের একজন—যে সাধারণত বেশ হাসিখুশি থাকে—হঠাৎ চুপচাপ হয়ে খাতার দিকে তাকিয়ে মনমরা হয়ে আছে, বাকিরা কেউ খেয়াল করেনি। আপনি কী করবেন?",
-      optionA: "আস্তে করে পাশে গিয়ে জিজ্ঞেস করি কোনো সমস্যা হয়েছে কি না।",
-      optionB: "ওকে ওর মতো একটু সময় দিই, আর আমি দলের কাজটা এগিয়ে নিয়ে যাই।",
+      optionA: "কাজ থামিয়ে আস্তে করে তার পাশে গিয়ে খোঁজ নিই—মানুষের মন ভালো থাকাটা আগে।",
+      optionB: "তাকে তার মতো একটু একা থাকতে দিই, আর আমি টিমের বাকি কাজটা এগিয়ে নিয়ে যাই।",
       feedbackA: "কেউ খেয়াল করেছে দেখে ও মন খুলে কথা বলে এবং হালকা বোধ করে।",
       feedbackB: "কোনো অস্বস্তি ছাড়াই দলের কাজ সময়মতো এগোতে থাকে।",
     },
@@ -511,15 +511,15 @@ const GAME_SCENES: Record<string, { en: GameScene; bn: GameScene }> = {
   q28: {
     en: {
       prompt: "When you share a workspace, study desk, or project folder with others, things start piling up—notes, cables, and supplies everywhere. What is your natural instinct?",
-      optionA: "Pause to sort, label, and put everything neatly in its place right now.",
-      optionB: "Leave things within easy reach and just grab what we need as we go.",
+      optionA: "Stop for a few minutes, sort everything neatly, and label where each thing belongs.",
+      optionB: "Leave things accessible as they are and just grab what we need without slowing down.",
       feedbackA: "Anyone can now find what they need in seconds.",
       feedbackB: "Nobody slows down—the work keeps moving fast.",
     },
     bn: {
       prompt: "একসাথে কাজ করার টেবিল বা প্রজেক্ট ফোল্ডারে কাগজপত্র, কেবল আর জিনিসপত্র এলোমেলো হয়ে জমতে শুরু করেছে। এমন দেখলে আপনার ভেতর থেকে কী করতে ইচ্ছে করে?",
-      optionA: "এখনই কাজ থামিয়ে সব আলাদা করে গুছিয়ে, লেবেল দিয়ে ঠিক জায়গায় রাখি।",
-      optionB: "হাতের কাছেই থাকুক, যখন যেটা লাগবে তখন খুঁজে নিয়ে কাজ চালিয়ে যাব।",
+      optionA: "কাজ একটু থামিয়ে আগে সব আলাদা করে গুছিয়ে, নাম লিখে ঠিকঠাক জায়গায় সাজিয়ে রাখি।",
+      optionB: "এখন গোছাতে সময় নষ্ট না করে হাতের কাছেই রাখি—যখন যেটা লাগবে নিয়ে নেব।",
       feedbackA: "এখন যে কেউ কয়েক সেকেন্ডেই দরকারি জিনিস খুঁজে পায়।",
       feedbackB: "গোছাতে সময় নষ্ট না করে সবাই দ্রুত কাজ চালিয়ে যায়।",
     },
@@ -527,15 +527,15 @@ const GAME_SCENES: Record<string, { en: GameScene; bn: GameScene }> = {
   q29: {
     en: {
       prompt: "After a long, successful day of hard work, your group decides to unwind and celebrate in the evening. How do you enjoy that time most?",
-      optionA: "Sit down for a real, unhurried catch-up with one or two close friends.",
-      optionB: "Mingle around the whole group, laughing and sharing the moment with everyone.",
+      optionA: "Sit down in a quiet spot with one or two close friends for a real, unhurried talk.",
+      optionB: "Float around the whole group, laughing, joking, and celebrating with everyone together.",
       feedbackA: "A meaningful conversation makes the evening feel special.",
       feedbackB: "The shared laughter brings the whole crew closer together.",
     },
     bn: {
       prompt: "সারাদিনের কঠিন পরিশ্রমের পর সফলভাবে কাজ শেষ করে সন্ধ্যায় সবাই মিলে একটু আড্ডা দেওয়ার সুযোগ হলো। এই সময়টা কীভাবে কাটাতে আপনার সবচেয়ে ভালো লাগে?",
-      optionA: "এক-দুজন কাছের বন্ধুর সাথে একপাশে বসে চা খেতে খেতে মন খুলে গল্প করি।",
-      optionB: "পুরো দলের সবার সাথে মিশে হইহুল্লোড় আর হাসি-আনন্দে সময় কাটাই।",
+      optionA: "একপাশে বসে এক-দুজন কাছের বন্ধুর সাথে চা খেতে খেতে গভীর ও মনের কথা বলে সময় কাটাই।",
+      optionB: "সবার সাথে মিলেমিশে, হইহুল্লোড় আর হাসি-ঠাট্টা করে পুরো দল একসাথে আনন্দ করি।",
       feedbackA: "কাছের মানুষদের সাথে গভীর ও সুন্দর একটা সময় কাটে।",
       feedbackB: "পুরো পরিবেশ হাসি-আনন্দে ভরে ওঠে।",
     },
@@ -543,15 +543,15 @@ const GAME_SCENES: Record<string, { en: GameScene; bn: GameScene }> = {
   q30: {
     en: {
       prompt: "You're asked to handle a repetitive, routine task—like checking names off a list at an entrance desk for an hour. How do you usually feel doing it?",
-      optionA: "I get bored fast unless I add a playful twist or a fresh way to do it.",
-      optionB: "I actually don't mind—I like keeping a steady, smooth rhythm.",
+      optionA: "Routine gets dull fast—I naturally start thinking of a fun twist or better way to do it.",
+      optionB: "I actually enjoy the steady rhythm—keeping things smooth and accurate feels satisfying.",
       feedbackA: "Your creative touch turns a dull task into a fun moment.",
       feedbackB: "The line moves smoothly and everyone gets handled quickly.",
     },
     bn: {
       prompt: "টানা এক ঘণ্টা একই ধরনের রুটিন কাজ করতে হচ্ছে—যেমন গেটে বসে সবার নাম তালিকা দেখে টিক দেওয়া। এমন কাজ করতে আপনার কেমন লাগে?",
-      optionA: "একই কাজ বারবার করতে খুব একঘেয়ে লাগে, তাই নিজের মতো মজার কোনো নতুন উপায় খুঁজি।",
-      optionB: "আমার খারাপ লাগে না—একই নিয়মে গুছিয়ে দ্রুত সবার কাজ করে দিতে ভালোই লাগে।",
+      optionA: "একই কাজ বারবার করতে খুব একঘেয়ে লাগে—মনে হয় এর মধ্যে নতুন বা মজার কিছু যোগ করি।",
+      optionB: "আমার খারাপ লাগে না—একই নিয়মে গুছিয়ে, নির্ভুলভাবে সবার কাজ করে দিতে বেশ ভালোই লাগে।",
       feedbackA: "নতুন ধরনের অভ্যর্থনা পেয়ে অতিথিরাও বেশ খুশি হয়।",
       feedbackB: "কাজ দ্রুত এগোয় এবং কাউকে অপেক্ষা করতে হয় না।",
     },
@@ -559,15 +559,15 @@ const GAME_SCENES: Record<string, { en: GameScene; bn: GameScene }> = {
   q31: {
     en: {
       prompt: "You're managing entry for a packed workshop where every seat is taken, and you've already turned others away to keep it fair. Then someone walks up asking for a special exception. What guides you?",
-      optionA: "Apply the exact same rule to everyone—fairness means no exceptions.",
-      optionB: "Listen to their situation and try to make room if it genuinely helps them.",
+      optionA: "Stick to the same rule for everyone—making an exception wouldn't be fair to those who waited.",
+      optionB: "Hear out their personal situation—if it really matters to them, I try to find a way to help.",
       feedbackA: "Everyone sees that the rules are clear, consistent, and fair.",
       feedbackB: "Your empathy makes a huge difference to someone who really needed it.",
     },
     bn: {
       prompt: "একটা কর্মশালায় সব সিট ভরে গেছে, নিয়ম মেনে আগেই কয়েকজনকে ফিরিয়ে দিয়েছেন। এমন সময় একজন এসে খুব অনুরোধ করল তাকে শুধু একজনের জন্য ভেতরে ঢুকতে দিতে। তখন কোনটা আপনার সিদ্ধান্তকে গাইড করে?",
-      optionA: "সবার জন্য নিয়ম সমান—আগে কয়েকজনকে না বলেছি, তাই কারো জন্য আলাদা ছাড় দেওয়া ঠিক হবে না।",
-      optionB: "তার আসল পরিস্থিতিটা বুঝে দেখি, খুব দরকার হলে মানবিক দিক থেকে একটা ব্যবস্থা করার চেষ্টা করি।",
+      optionA: "সবার জন্য নিয়ম সমান রাখা—আগে কয়েকজনকে না বলেছি, তাই কারো জন্য আলাদা ছাড় দেওয়া ন্যায্য হবে না।",
+      optionB: "মানুষটার আসল সমস্যাটা শুনি—খুব জরুরি হলে মানবিক দিক থেকে একটা ব্যবস্থা করে দেওয়ার চেষ্টা করি।",
       feedbackA: "সবাই দেখে যে নিয়ম সবার জন্য সমান ও ন্যায্য।",
       feedbackB: "আপনার সহানুভূতিতে মানুষটি ভীষণ উপকৃত ও খুশি হয়।",
     },
@@ -575,15 +575,15 @@ const GAME_SCENES: Record<string, { en: GameScene; bn: GameScene }> = {
   q32: {
     en: {
       prompt: "Think about how you handle big deadlines—like submitting a major project or getting ready for an event. When do you usually feel most in your element?",
-      optionA: "Right in the final stretch—the last-minute rush sharpens my focus.",
-      optionB: "Well ahead of time—I feel best when everything is wrapped up early.",
+      optionA: "In the final stretch—when the clock is ticking, my focus locks in and I move fast.",
+      optionB: "Well before the deadline—finishing early gives me peace of mind and zero stress.",
       feedbackA: "You thrive under pressure and pull things together fast.",
       feedbackB: "Early prep keeps everything calm with zero last-minute panic.",
     },
     bn: {
       prompt: "বড় কোনো প্রজেক্ট জমা দেওয়া বা অনুষ্ঠানের শেষ মুহূর্তের প্রস্তুতির কথা ভাবুন। কাজের কোন সময়টাতে আপনি সবচেয়ে ভালো পারফর্ম করেন?",
-      optionA: "একদম শেষ সময়ের চাপে—সময় কম থাকলে আমার মনোযোগ দ্বিগুণ বেড়ে যায় আর দ্রুত সমাধান বের করি।",
-      optionB: "সময় থাকতে আগেই—তাড়াহুড়ো এড়াতে আগে থেকেই সব কাজ গুছিয়ে রাখতে পারলে আমি সবচেয়ে স্বস্তি পাই।",
+      optionA: "একদম শেষ সময়ের চাপে—সময় কম থাকলে আমার মনোযোগ দ্বিগুণ বেড়ে যায় আর দ্রুত কাজ নামাতে পারি।",
+      optionB: "সময় থাকতে আগেই—শেষ মুহূর্তের তাড়াহুড়ো এড়িয়ে আগেভাগেই সব গুছিয়ে রাখলে আমি সবচেয়ে স্বস্তি পাই।",
       feedbackA: "চাপের মধ্যেও দারুণভাবে কাজ সামলে শেষ করতে পারেন।",
       feedbackB: "আগের প্রস্তুতির কারণে কোনো টেনশন ছাড়াই সব শান্তভাবে শেষ হয়।",
     },
