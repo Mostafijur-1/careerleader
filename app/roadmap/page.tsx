@@ -437,7 +437,7 @@ export default function RoadmapPage() {
   // Get description for up next task
   const upNextDesc = useMemo(() => {
     if (!upNextTask) return ""
-    return taskDescriptions[upNextTask] || (lang === 'bn' ? "আপনার ক্যারিয়ার অগ্রগতির জন্য এই পরবর্তী পদক্ষেপটি অনুশীলন করুন।" : "Practice this next step to advance along your chosen career track.")
+    return taskDescriptions[upNextTask] || (lang === 'bn' ? "আপনার ক্যারিয়ার প্রোগ্রেসর জন্য এই পরবর্তী পদক্ষেপটি অনুশীলন করুন।" : "Practice this next step to advance along your chosen career track.")
   }, [upNextTask, lang])
 
   // Check milestone completion status for the 4 phases
@@ -612,7 +612,7 @@ export default function RoadmapPage() {
                   {/* Overall Progress Card */}
                   <div className="bg-white border border-slate-200 rounded-3xl p-6 shadow-xs space-y-4">
                     <h2 className="text-xs font-bold text-slate-400 uppercase tracking-wider">
-                      {lang === 'bn' ? "সামগ্রিক অগ্রগতি" : "Overall Progress"}
+                      {lang === 'bn' ? "মোট প্রোগ্রেস" : "Overall Progress"}
                     </h2>
 
                     <div className="space-y-2">
@@ -748,7 +748,7 @@ export default function RoadmapPage() {
                   <div className="flex justify-center pt-2">
                     <button 
                       onClick={() => {
-                        if (confirm(lang === 'bn' ? "আপনি কি রোডম্যাপের অগ্রগতি রিসেট করতে চান?" : "Are you sure you want to reset your roadmap progress?")) {
+                        if (confirm(lang === 'bn' ? "আপনি কি রোডম্যাপের প্রোগ্রেস রিসেট করতে চান?" : "Are you sure you want to reset your roadmap progress?")) {
                           setCompletedTasks([])
                           void persistRoadmapProgress([])
                         }

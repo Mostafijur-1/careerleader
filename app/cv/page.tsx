@@ -136,7 +136,7 @@ export default function CvGeneratorPage() {
     const items: string[] = []
     if (!cv.phone?.trim()) items.push(lang === "bn" ? "ফোন নম্বর" : "phone number")
     if (cv.summary.trim().length < 80) items.push(lang === "bn" ? "শক্তিশালী সারাংশ" : "a stronger summary")
-    if (cv.skills.length < 4) items.push(lang === "bn" ? "কমপক্ষে ৪টি দক্ষতা" : "at least 4 skills")
+    if (cv.skills.length < 4) items.push(lang === "bn" ? "কমপক্ষে ৪টি স্কিল" : "at least 4 skills")
     if (!cv.education.length) items.push(lang === "bn" ? "শিক্ষা" : "education")
     if (!cv.experience.length && !cv.projects.length) items.push(lang === "bn" ? "অভিজ্ঞতা বা বাস্তব প্রজেক্ট" : "experience or a real project")
     if (!cv.linkedin && !cv.portfolio) items.push(lang === "bn" ? "LinkedIn বা পোর্টফোলিও" : "LinkedIn or portfolio")
@@ -164,7 +164,7 @@ export default function CvGeneratorPage() {
         if (!res.ok) throw new Error(data.error || "Could not save CV")
         setUser({ ...user, journey: data.journey, cvDraft: data.cvDraft })
       }
-      if (showConfirmation) setMessage(lang === "bn" ? "সিভি সংরক্ষিত হয়েছে" : "CV saved")
+      if (showConfirmation) setMessage(lang === "bn" ? "সিভি সেভ হয়েছে" : "CV saved")
     } catch (saveError) {
       setError(saveError instanceof Error ? saveError.message : "Could not save CV")
     } finally {

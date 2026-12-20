@@ -207,7 +207,7 @@ function MentorsContent() {
     
     if (status === "accepted") {
       return {
-        text: lang === 'bn' ? "বার্তা পাঠান" : "Chat",
+        text: lang === 'bn' ? "মেসেজ পাঠান" : "Chat",
         className: "bg-emerald-600 hover:bg-emerald-700 text-white px-5 py-2.5 rounded-xl text-xs font-bold w-32 shrink-0 text-center active:scale-95 transition duration-200 cursor-pointer flex items-center justify-center gap-1",
         disabled: false,
         status: "accepted"
@@ -225,7 +225,7 @@ function MentorsContent() {
   function getMentorshipStyle(headline: string) {
     const lower = headline.toLowerCase()
     if (lower.includes("google") || lower.includes("software") || lower.includes("devops")) {
-      return lang === 'bn' ? "টেকনিক্যাল এবং বিশ্লেষণাত্মক" : "Friendly & Supportive"
+      return lang === 'bn' ? "টেকনিক্যাল এবং অ্যানালিটিক্যাল" : "Friendly & Supportive"
     }
     if (lower.includes("microsoft") || lower.includes("manager") || lower.includes("founder")) {
       return lang === 'bn' ? "অনুপ্রেরণামূলক এবং ব্যবহারিক" : "Motivational & Practical"
@@ -276,7 +276,7 @@ function MentorsContent() {
               type="text"
               value={searchQuery}
               onChange={e => setSearchQuery(e.target.value)}
-              placeholder={lang === 'bn' ? "মেন্টরের নাম বা দক্ষতা দিয়ে খুঁজুন..." : "Search by name or skills (e.g. React)..."}
+              placeholder={lang === 'bn' ? "মেন্টরের নাম বা স্কিল দিয়ে খুঁজুন..." : "Search by name or skills (e.g. React)..."}
               className="w-full pl-10 pr-4 py-3 bg-white border border-slate-200 rounded-2xl text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 transition"
             />
             {searchQuery && (
@@ -516,7 +516,7 @@ function MentorsContent() {
 
               {/* Expertise tags */}
               <div className="space-y-2">
-                <h4 className="text-xs font-bold text-slate-900 uppercase tracking-wide">{lang === 'bn' ? "দক্ষতা ক্ষেত্র" : "Expertise"}</h4>
+                <h4 className="text-xs font-bold text-slate-900 uppercase tracking-wide">{lang === 'bn' ? "স্কিল ক্ষেত্র" : "Expertise"}</h4>
                 <div className="flex flex-wrap gap-1.5 pl-1">
                   {selectedMentorProfile.expertise.map((tag, idx) => (
                     <span 
@@ -541,7 +541,7 @@ function MentorsContent() {
                   }}
                   className="flex-1 py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 font-extrabold text-white text-xs shadow-md active:scale-95 text-center transition cursor-pointer"
                 >
-                  {lang === 'bn' ? "বার্তা পাঠান" : "Chat with Mentor"}
+                  {lang === 'bn' ? "মেসেজ পাঠান" : "Chat with Mentor"}
                 </button>
               ) : requestStatuses[selectedMentorProfile.email.toLowerCase()] === "pending" ? (
                 <button

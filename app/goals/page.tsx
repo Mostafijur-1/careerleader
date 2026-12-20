@@ -281,7 +281,7 @@ export default function GoalsPage() {
           {/* Skill Level */}
           <div className="space-y-2">
             <label className="block text-xs font-bold uppercase tracking-wider text-slate-500">
-              {lang === 'bn' ? "বর্তমান দক্ষতা স্তর" : "Current Skill Level"}
+              {lang === 'bn' ? "বর্তমান স্কিল লেভেল" : "Current Skill Level"}
             </label>
             <select
               value={skillLevel}
@@ -311,7 +311,7 @@ export default function GoalsPage() {
           {/* Focus Areas Tags input */}
           <div className="space-y-3">
             <label className="block text-xs font-bold uppercase tracking-wider text-slate-500">
-              {lang === 'bn' ? "পছন্দসই ফোকাস এরিয়া (ঐচ্ছিক)" : "Preferred Focus Areas (Optional)"}
+              {lang === 'bn' ? "পছন্দের ফোকাস এরিয়া (অপশনাল)" : "Preferred Focus Areas (Optional)"}
             </label>
             
             {/* Active tags */}
@@ -483,7 +483,7 @@ export default function GoalsPage() {
                 <span className="text-base">📊</span>
                 <div>
                   <p className="text-[9px] font-bold uppercase text-slate-400 leading-none mb-0.5">
-                    {lang === 'bn' ? "দক্ষতার স্তর" : "Skill Level"}
+                    {lang === 'bn' ? "স্কিল লেভেল" : "Skill Level"}
                   </p>
                   <p className="text-slate-800 font-extrabold">{skillLevel}</p>
                 </div>

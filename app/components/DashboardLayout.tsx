@@ -270,23 +270,23 @@ export default function DashboardLayout({
       case "dashboard":
         return lang === 'bn' ? "ড্যাশবোর্ড" : "Student Dashboard"
       case "assessment":
-        return lang === 'bn' ? "মূল্যায়ন ও ফলাফল" : "Assessment & Recommendations"
+        return lang === 'bn' ? "অ্যাসেসমেন্ট ও রেজাল্ট" : "Assessment & Recommendations"
       case "explore-careers":
-        return lang === 'bn' ? "ক্যারিয়ার অন্বেষণ" : "Explore Careers"
+        return lang === 'bn' ? "ক্যারিয়ার এক্সপ্লোর" : "Explore Careers"
       case "ai-advisor":
-        return lang === 'bn' ? "এআই ক্যারিয়ার পরামর্শক" : "AI Career Advisor"
+        return lang === 'bn' ? "AI ক্যারিয়ার অ্যাডভাইজার" : "AI Career Advisor"
       case "mentors":
-        return lang === 'bn' ? "মেন্টরবৃন্দ" : "Mentors"
+        return lang === 'bn' ? "মেন্টর" : "Mentors"
       case "goals":
-        return lang === 'bn' ? "লক্ষ্য নির্ধারণ" : "Goals"
+        return lang === 'bn' ? "গোল সেটিং" : "Goals"
       case "roadmap":
         return lang === 'bn' ? "রোডম্যাপ" : "Roadmap"
       case "cv":
         return lang === 'bn' ? "সিভি জেনারেটর" : "CV Generator"
       case "resources":
-        return lang === 'bn' ? "রিসোর্স লাইব্রেরি" : "Learning Resources"
+        return lang === 'bn' ? "লার্নিং রিসোর্স" : "Learning Resources"
       case "messages":
-        return lang === 'bn' ? "বার্তা আদান-প্রদান" : "Mentor Conversations"
+        return lang === 'bn' ? "মেন্টর চ্যাট" : "Mentor Conversations"
       case "profile":
         return lang === 'bn' ? "প্রোফাইল সেটিংস" : "User Profile"
       default:
@@ -300,36 +300,36 @@ export default function DashboardLayout({
     ? {
         href: "/assessment",
         title: lang === "bn" ? "অ্যাসেসমেন্ট দিন" : "Take the assessment",
-        body: lang === "bn" ? "আপনার জন্য মানানসই পথ খুঁজে শুরু করুন।" : "Start by finding the paths that fit you.",
+        body: lang === "bn" ? "আপনার সাথে মানানসই ক্যারিয়ার খুঁজে শুরু করুন।" : "Start by finding the paths that fit you.",
       }
     : !user.journey?.selectedCareer
       ? {
           href: "/explore-careers",
-          title: lang === "bn" ? "একটি দিক বেছে নিন" : "Choose a direction",
-          body: lang === "bn" ? "আপনার সুপারিশগুলো তুলনা করুন।" : "Compare your recommended career paths.",
+          title: lang === "bn" ? "একটা ট্র্যাক বেছে নিন" : "Choose a direction",
+          body: lang === "bn" ? "আপনার জন্য সাজেস্ট করা ক্যারিয়ারগুলো তুলনা করুন।" : "Compare your recommended career paths.",
         }
       : !user.goal
         ? {
             href: "/goals",
-            title: lang === "bn" ? "লক্ষ্য নির্ধারণ করুন" : "Set a career goal",
-            body: lang === "bn" ? "আপনার নির্বাচিত পথকে একটি বাস্তব লক্ষ্যে পরিণত করুন।" : "Turn your chosen direction into a practical goal.",
+            title: lang === "bn" ? "ক্যারিয়ার গোল ঠিক করুন" : "Set a career goal",
+            body: lang === "bn" ? "আপনার পছন্দের পথকে একটা বাস্তব গোলে পরিণত করুন।" : "Turn your chosen direction into a practical goal.",
           }
         : (user.journey?.roadmapProgress || 0) < 100
           ? {
               href: "/roadmap",
-              title: lang === "bn" ? "পরবর্তী কাজটি করুন" : "Complete your next task",
-              body: lang === "bn" ? "আপনার রোডম্যাপ থেকে এগিয়ে যান।" : "Keep moving through your roadmap.",
+              title: lang === "bn" ? "পরের কাজটি করুন" : "Complete your next task",
+              body: lang === "bn" ? "আপনার রোডম্যাপ মেনে এগিয়ে যান।" : "Keep moving through your roadmap.",
             }
           : !user.cvDraft
             ? {
                 href: "/cv",
                 title: lang === "bn" ? "আপনার সিভি তৈরি করুন" : "Build your practical CV",
-                body: lang === "bn" ? "আপনার অগ্রগতিকে আবেদনযোগ্য সিভিতে সাজান।" : "Turn your progress into an application-ready CV.",
+                body: lang === "bn" ? "আপনার প্রোগ্রেসগুলো দিয়ে চাকরির উপযোগী সিভি বানান।" : "Turn your progress into an application-ready CV.",
               }
             : {
                 href: "/cv",
-                title: lang === "bn" ? "সিভি হালনাগাদ রাখুন" : "Keep your CV current",
-                body: lang === "bn" ? "নতুন দক্ষতা ও অর্জন যোগ করুন।" : "Add new skills and evidence as you progress.",
+                title: lang === "bn" ? "সিভি আপডেট রাখুন" : "Keep your CV current",
+                body: lang === "bn" ? "নতুন স্কিল ও অভিজ্ঞতা যোগ করে সিভি আপডেট করুন।" : "Add new skills and evidence as you progress.",
               }
 
   return (

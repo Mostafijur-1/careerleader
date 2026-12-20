@@ -34,7 +34,7 @@ function GuestDashboardView() {
           </h2>
           <p className="text-slate-500 text-sm sm:text-base leading-relaxed">
             {lang === 'bn' 
-              ? "ক্যারিয়ার লিডারের পূর্ণাঙ্গ ফিচারসমূহ ব্যবহার করতে এবং আপনার অগ্রগতি ট্র্যাক করতে অনুগ্রহ করে লগইন বা নিবন্ধন করুন।" 
+              ? "ক্যারিয়ার লিডারের পূর্ণাঙ্গ ফিচারসমূহ ব্যবহার করতে এবং আপনার প্রোগ্রেস ট্র্যাক করতে অনুগ্রহ করে লগইন বা রেজিস্ট্রেশন করুন।" 
               : "Access custom learning paths, track your skill progress, schedule mock interviews, and coordinate with expert industry mentors."
             }
           </p>
@@ -52,8 +52,8 @@ function GuestDashboardView() {
               desc: lang === 'bn' ? "শিল্প বিশেষজ্ঞদের সাথে ওয়ান-টু-ওয়ান চ্যাট।" : "Chat directly with vetted industry professionals." 
             },
             { 
-              title: lang === 'bn' ? "দক্ষতা ও অগ্রগতি ট্র্যাকিং" : "Skill & Progress Tracking", 
-              desc: lang === 'bn' ? "রিসোর্স এনরোলমেন্ট ও অগ্রগতি পর্যবেক্ষণ।" : "Enroll in courses and visually monitor growth." 
+              title: lang === 'bn' ? "স্কিল ও প্রোগ্রেস ট্র্যাকিং" : "Skill & Progress Tracking", 
+              desc: lang === 'bn' ? "কোর্স এনরোলমেন্ট আর প্রোগ্রেস দেখুন।" : "Enroll in courses and visually monitor growth." 
             },
             { 
               title: lang === 'bn' ? "লক্ষ্য ও মাইলস্টোন" : "Goals & Milestones", 
@@ -76,7 +76,7 @@ function GuestDashboardView() {
             onClick={openAuthModal}
             className="w-full sm:w-auto px-8 py-3 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-extrabold text-sm rounded-xl shadow-md transition transform hover:scale-103 active:scale-97 cursor-pointer"
           >
-            {lang === 'bn' ? "লগইন / নিবন্ধন করুন" : "Get Started Now"}
+            {lang === 'bn' ? "লগইন / রেজিস্টার করুন" : "Get Started Now"}
           </button>
         </div>
       </div>
@@ -435,7 +435,7 @@ function DashboardContent() {
     } catch (err) {
       console.error("AI Advisor error:", err)
       const errorMsg = lang === 'bn'
-        ? "দুঃখিত, এআই সংযোগে সমস্যা হয়েছে। অনুগ্রহ করে আবার চেষ্টা করুন।"
+        ? "দুঃখিত, AI কানেকশনে সমস্যা হয়েছে। আবার চেষ্টা করুন।"
         : "Sorry, I encountered an error connecting to the service. Please try again."
       const aiMsg = {
         id: `ai-err-${Date.now()}`,
@@ -598,30 +598,30 @@ function DashboardContent() {
   const preparationSteps = [
     {
       id: 1,
-      title: lang === 'bn' ? "১. ক্যারিয়ার মূল্যায়ন সম্পন্নকরণ" : "1. Complete Career Assessment",
+      title: lang === 'bn' ? "১. ক্যারিয়ার অ্যাসেসমেন্ট দিন" : "1. Complete Career Assessment",
       status: hasTakenAssessment ? "completed" : "pending",
-      desc: lang === 'bn' ? "আপনার ব্যক্তিত্ব ও আগ্রহ নিরূপণ করুন।" : "Identify your core personality traits and interests.",
+      desc: lang === 'bn' ? "আপনার পার্সোনালিটি আর আগ্রহ জেনে নিন।" : "Identify your core personality traits and interests.",
       link: "/assessment"
     },
     {
       id: 2,
       title: lang === 'bn' ? "২. ক্যারিয়ারের দিক নির্বাচন" : "2. Choose a Career Direction",
       status: hasSelectedCareer ? "completed" : "pending",
-      desc: lang === 'bn' ? "সুপারিশ তুলনা করে একটি প্রধান দিক বেছে নিন।" : "Compare your recommendations and choose one primary direction.",
+      desc: lang === 'bn' ? "সাজেস্ট করা ক্যারিয়ারগুলো দেখে একটা ট্র্যাক বেছে নিন।" : "Compare your recommendations and choose one primary direction.",
       link: "/explore-careers"
     },
     {
       id: 3,
       title: lang === 'bn' ? "৩. বাস্তব লক্ষ্য নির্ধারণ" : "3. Set a Practical Goal",
       status: hasGoal ? "completed" : "pending",
-      desc: lang === 'bn' ? "টার্গেট তারিখ, দক্ষতার স্তর ও ফোকাস ঠিক করুন।" : "Define a target date, current level, and focus areas.",
+      desc: lang === 'bn' ? "টার্গেট তারিখ, স্কিল লেভেল আর ফোকাস ঠিক করুন।" : "Define a target date, current level, and focus areas.",
       link: "/goals"
     },
     {
       id: 4,
       title: lang === 'bn' ? "৪. রোডম্যাপে কাজ শুরু" : "4. Start Your Roadmap",
       status: hasRoadmapProgress ? "completed" : "pending",
-      desc: lang === 'bn' ? "প্রথম বাস্তব কাজটি সম্পন্ন করে অগ্রগতি শুরু করুন।" : "Complete the first concrete task in your roadmap.",
+      desc: lang === 'bn' ? "প্রথম কাজটা শেষ করে প্রোগ্রেস শুরু করুন।" : "Complete the first concrete task in your roadmap.",
       link: "/roadmap"
     },
     {
@@ -691,7 +691,7 @@ function DashboardContent() {
                   {lang === 'bn' ? `স্বাগতম, ${studentName}! 👋` : `Welcome Back, ${studentName}! 👋`}
                 </h1>
                 <p className="text-slate-500 text-sm sm:text-base mt-1 leading-relaxed">
-                  {lang === 'bn' ? "আপনার ক্যারিয়ার প্রস্তুতি অগ্রগতি ট্র্যাক করুন এবং পরবর্তী ধাপের নির্দেশনা দেখুন।" : "Track your career preparation journey and prepare for the next steps."}
+                  {lang === 'bn' ? "আপনার ক্যারিয়ার প্রস্তুতি প্রোগ্রেস ট্র্যাক করুন এবং পরবর্তী ধাপের নির্দেশনা দেখুন।" : "Track your career preparation journey and prepare for the next steps."}
                 </p>
               </div>
 
@@ -708,14 +708,14 @@ function DashboardContent() {
                       <div className="relative flex flex-col sm:flex-row sm:items-center justify-between gap-6">
                         <div className="space-y-2">
                           <span className="inline-block px-3 py-1 bg-indigo-50/70 text-indigo-700 text-[10px] font-bold rounded-full uppercase tracking-wider">
-                            ✨ {lang === 'bn' ? "ব্যক্তিত্ব ধরন ও আগ্রহ" : "Personality & Interests"}
+                            ✨ {lang === 'bn' ? "পার্সোনালিটি টাইপ ও আগ্রহ" : "Personality & Interests"}
                           </span>
                           <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900 leading-snug">
-                            {lang === 'bn' ? "ব্যক্তিত্ব মূল্যায়ন সম্পন্ন হয়েছে" : "Career Assessment Completed"}
+                            {lang === 'bn' ? "অ্যাসেসমেন্ট শেষ হয়েছে" : "Career Assessment Completed"}
                           </h2>
                           <p className="text-slate-500 text-xs sm:text-sm max-w-md leading-relaxed">
                             {lang === 'bn' 
-                              ? "আপনার ব্যক্তিত্ব ধরণ এবং আগ্রহের উপর ভিত্তি করে ক্যারিয়ার ম্যাচগুলি প্রস্তুত রয়েছে।" 
+                              ? "আপনার পার্সোনালিটি টাইপ এবং আগ্রহের উপর ভিত্তি করে ক্যারিয়ার ম্যাচগুলি প্রস্তুত রয়েছে।" 
                               : "Your career matches based on personality and interests are ready to view."
                             }
                           </p>
@@ -733,12 +733,12 @@ function DashboardContent() {
                               href="/explore-careers"
                               className="inline-flex justify-center items-center py-2.5 px-5 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-extrabold rounded-xl shadow-md transition transform hover:scale-103 active:scale-97 text-xs"
                             >
-                              {lang === 'bn' ? "ক্যারিয়ার সুপারিশসমূহ দেখুন →" : "View Career Matches →"}
+                              {lang === 'bn' ? "সাজেস্টেড ক্যারিয়ার দেখুন →" : "View Career Matches →"}
                             </Link>
                           </div>
                         </div>
                         <div className="bg-gradient-to-br from-blue-600 to-indigo-600 p-5 rounded-2xl text-center text-white shadow-lg shadow-blue-100 shrink-0 flex flex-col justify-center items-center">
-                          <p className="text-blue-100 text-[10px] font-bold tracking-wider uppercase mb-0.5">{lang === 'bn' ? "ব্যক্তিত্ব ধরন" : "MBTI Type"}</p>
+                          <p className="text-blue-100 text-[10px] font-bold tracking-wider uppercase mb-0.5">{lang === 'bn' ? "পার্সোনালিটি ধরন" : "MBTI Type"}</p>
                           <h3 className="text-2xl font-black tracking-tight">{user?.mbti || localMbti || "ESTJ"}</h3>
                         </div>
                       </div>
@@ -750,10 +750,10 @@ function DashboardContent() {
                       <div className="relative flex flex-col sm:flex-row sm:items-center justify-between gap-6">
                         <div className="space-y-2">
                           <span className="inline-block px-3 py-1 text-xs font-bold rounded-full uppercase tracking-wider bg-amber-50 text-amber-700">
-                            {lang === 'bn' ? "মূল্যায়ন বাকি" : "Assessment Pending"}
+                            {lang === 'bn' ? "অ্যাসেসমেন্ট বাকি" : "Assessment Pending"}
                           </span>
                           <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900 leading-snug">
-                            {lang === 'bn' ? "ব্যক্তিত্ব ও ক্যারিয়ার মূল্যায়ন শুরু করুন" : "Take Your Personality Assessment"}
+                            {lang === 'bn' ? "পার্সোনালিটি ও ক্যারিয়ার অ্যাসেসমেন্ট শুরু করুন" : "Take Your Personality Assessment"}
                           </h2>
                           <p className="text-slate-500 text-sm max-w-md leading-relaxed">
                             {lang === 'bn' ? "মাত্র ৫ মিনিটে আপনার আদর্শ ক্যারিয়ার পথ খুঁজে বের করুন।" : "Discover your ideal career path based on personality traits and interests in 5 mins."}
@@ -763,7 +763,7 @@ function DashboardContent() {
                           href="/assessment" 
                           className="w-full sm:w-auto inline-flex justify-center items-center py-3 px-6 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-extrabold rounded-xl shadow-md transition transform hover:scale-103 active:scale-97 text-sm"
                         >
-                          {lang === 'bn' ? "মূল্যায়ন শুরু করুন" : "Start Assessment"}
+                          {lang === 'bn' ? "অ্যাসেসমেন্ট শুরু করুন" : "Start Assessment"}
                         </Link>
                       </div>
                     </div>
@@ -776,7 +776,7 @@ function DashboardContent() {
                     <div className="flex items-center justify-between border-b border-slate-100 pb-4">
                       <div>
                         <h3 className="font-extrabold text-slate-900 text-lg sm:text-xl">
-                          {lang === 'bn' ? "ক্যারিয়ার প্রস্তুতি অগ্রগতি" : "Career Preparation Progress"}
+                          {lang === 'bn' ? "ক্যারিয়ার প্রস্তুতির প্রোগ্রেস" : "Career Preparation Progress"}
                         </h3>
                         <p className="text-slate-400 text-xs font-semibold mt-0.5">
                           {lang === 'bn' ? "আপনার ক্যারিয়ার ট্র্যাকের মোট ধাপসমূহ" : "Step-by-step career readiness checklist"}
@@ -914,10 +914,10 @@ function DashboardContent() {
                           <div className="flex items-center justify-between">
                             <div>
                               <h3 className="font-extrabold text-slate-900 text-base">
-                                {lang === 'bn' ? "মেন্টর-নির্দেশিত অগ্রগতি" : "Mentor-Guided Progress"}
+                                {lang === 'bn' ? "মেন্টরের গাইড করা প্রোগ্রেস" : "Mentor-Guided Progress"}
                               </h3>
                               <p className="text-slate-400 text-xs font-semibold mt-0.5">
-                                {lang === 'bn' ? "আপনার মেন্টর দ্বারা চিহ্নিত অগ্রগতি" : "Growth evaluation score assigned by your mentor"}
+                                {lang === 'bn' ? "আপনার মেন্টরের দেওয়া প্রোগ্রেস" : "Growth evaluation score assigned by your mentor"}
                               </p>
                             </div>
                             <span className="font-black text-indigo-600 bg-indigo-50 px-3 py-1 rounded-lg text-xs">
@@ -989,10 +989,10 @@ function DashboardContent() {
                   <div className="bg-white border border-slate-200 rounded-3xl p-6 shadow-xs space-y-4">
                     <div>
                       <h3 className="font-extrabold text-slate-900 text-base">
-                        {lang === 'bn' ? "চলমান দক্ষতামূলক কোর্স" : "Enrolled Skill Courses"}
+                        {lang === 'bn' ? "চলমান স্কিল কোর্স" : "Enrolled Skill Courses"}
                       </h3>
                       <p className="text-slate-400 text-xs font-medium mt-0.5">
-                        {lang === 'bn' ? "আপনার চলমান শেখার অগ্রগতি" : "Track learning resources and lessons"}
+                        {lang === 'bn' ? "আপনার শেখার প্রোগ্রেস" : "Track learning resources and lessons"}
                       </p>
                     </div>
 
@@ -1035,7 +1035,7 @@ function DashboardContent() {
 
                               <div className="space-y-1">
                                 <div className="flex items-center justify-between text-[10px] font-bold text-slate-500">
-                                  <span>{lang === 'bn' ? "অগ্রগতি" : "Progress"}</span>
+                                  <span>{lang === 'bn' ? "প্রোগ্রেস" : "Progress"}</span>
                                   <span>{progress}%</span>
                                 </div>
                                 <div className="w-full bg-slate-200 rounded-full h-1.5 overflow-hidden">
@@ -1142,7 +1142,7 @@ function DashboardContent() {
                     type="text"
                     value={resourceSearch}
                     onChange={e => setResourceSearch(e.target.value)}
-                    placeholder={lang === 'bn' ? "কোর্স বা দক্ষতা দিয়ে খুঁজুন..." : "Search courses, tags, or skills..."}
+                    placeholder={lang === 'bn' ? "কোর্স বা স্কিল দিয়ে খুঁজুন..." : "Search courses, tags, or skills..."}
                     className="w-full pl-10 pr-4 py-2 border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500"
                   />
                   {resourceSearch && (
@@ -1582,7 +1582,7 @@ function DashboardContent() {
                   {[
                     lang === 'bn' ? "এইচএসসি-র পর সেরা ক্যারিয়ার কি?" : "Best career paths after HSC?",
                     lang === 'bn' ? "কম্পিউটার সায়েন্স পড়ার জন্য রোডম্যাপ?" : "Roadmap for Computer Science?",
-                    lang === 'bn' ? "ইউআই/ইউএক্স ডিজাইনার হতে কি দক্ষতা দরকার?" : "Skills needed for UI/UX Designer?",
+                    lang === 'bn' ? "UI/UX ডিজাইনার হতে কী কী স্কিল লাগে?" : "Skills needed for UI/UX Designer?",
                     lang === 'bn' ? "একজন মেন্টর কিভাবে ক্যারিয়ারে সাহায্য করে?" : "How does a mentor help in career?"
                   ].map((s) => (
                     <button
@@ -1726,7 +1726,7 @@ function DashboardContent() {
                       </div>
 
                       <div className="space-y-1.5">
-                        <label className="text-xs font-bold text-slate-600 block">{lang === 'bn' ? "ব্যক্তিত্ব ধরণ (MBTI)" : "Personality (MBTI)"}</label>
+                        <label className="text-xs font-bold text-slate-600 block">{lang === 'bn' ? "পার্সোনালিটি টাইপ (MBTI)" : "Personality (MBTI)"}</label>
                         <input
                           type="text"
                           value={user?.mbti || localMbti || "ESTJ"}
@@ -1750,7 +1750,7 @@ function DashboardContent() {
                   {/* Skills tags selection */}
                   <div className="space-y-4 pt-2">
                     <h3 className="font-extrabold text-slate-900 text-base border-b border-slate-100 pb-2">
-                      {lang === 'bn' ? "মূল দক্ষতা সমূহ" : "Skills & Competencies"}
+                      {lang === 'bn' ? "মূল স্কিলসমূহ" : "Skills & Competencies"}
                     </h3>
                     
                     <div className="space-y-3">

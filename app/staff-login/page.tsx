@@ -65,7 +65,7 @@ export default function StaffLoginPage() {
     }
 
     if (mode === "register") {
-      setMessage(lang === 'bn' ? "মেন্টর নিবন্ধন সফল হয়েছে। আপনি এখন লগইন করতে পারেন।" : "Mentor registration successful. You can now log in.");
+      setMessage(lang === 'bn' ? "মেন্টর রেজিস্ট্রেশন সফল হয়েছে। আপনি এখন লগইন করতে পারেন।" : "Mentor registration successful. You can now log in.");
       setMessageType("success");
       setMode("login");
       setPassword("");
@@ -143,7 +143,7 @@ export default function StaffLoginPage() {
                     : "text-slate-400 hover:text-slate-200 hover:bg-slate-900/40"
                 }`}
               >
-                {lang === 'bn' ? "মেন্টর নিবন্ধন" : "Register as Mentor"}
+                {lang === 'bn' ? "মেন্টর রেজিস্ট্রেশন" : "Register as Mentor"}
               </button>
             </div>
 

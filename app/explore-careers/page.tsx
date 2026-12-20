@@ -124,20 +124,20 @@ const INTAKE_BN: Record<string, string> = {
   Science: "বিজ্ঞান",
   Business: "ব্যবসা",
   Design: "ডিজাইন",
-  Communication: "যোগাযোগ",
-  Research: "গবেষণা",
-  Teaching: "শিক্ষাদান",
+  Communication: "কমিউনিকেশন",
+  Research: "রিসার্চ",
+  Teaching: "টিচিং",
   "Solving problems": "সমস্যা সমাধান",
   "Working with data": "ডেটা নিয়ে কাজ",
-  "Creating or designing": "তৈরি বা ডিজাইন করা",
+  "Creating or designing": "ক্রিয়েটিভ ও ডিজাইনের কাজ",
   "Helping people": "মানুষকে সাহায্য করা",
-  "Leading a team": "দলকে নেতৃত্ব দেওয়া",
-  "Building things": "কিছু তৈরি করা",
-  "Problem solving": "সমস্যা সমাধান",
-  Teamwork: "দলগত কাজ",
-  Leadership: "নেতৃত্ব",
-  Creativity: "সৃজনশীলতা",
-  Planning: "পরিকল্পনা",
+  "Leading a team": "টিম লিড করা",
+  "Building things": "নতুন কিছু তৈরি করা",
+  "Problem solving": "প্রবলেম সলভিং",
+  Teamwork: "টিমওয়ার্ক",
+  Leadership: "লিডারশিপ",
+  Creativity: "ক্রিয়েটিভিটি",
+  Planning: "প্ল্যানিং",
   "Get a job": "চাকরি করা",
   "Higher education": "উচ্চশিক্ষা",
   "Start a business": "ব্যবসা শুরু করা",
@@ -266,26 +266,26 @@ const SECTOR_QUEST_COPY = {
   },
   bn: {
     eyebrow: "ক্যারিয়ার ওয়ার্ল্ডস",
-    title: "ভূমিকায় খেলে ক্যারিয়ার অন্বেষণ করুন",
-    intro: "একজন এক্সপ্লোরার তৈরি করুন, তিনটি ক্যারিয়ার জগতের একটিতে প্রবেশ করুন এবং উপযুক্ত ভূমিকার কার্ড আনলক করুন।",
-    honest: "কোনো একটিই বিজয়ী পোর্টাল নয়। যে অভিযানটি সত্যিই চেষ্টা করতে চান সেটি বেছে নিন।",
+    title: "মজার গেমের মাধ্যমে ক্যারিয়ার খুঁজে নিন",
+    intro: "আপনার পছন্দমতো ক্যারিয়ার ট্র্যাক বেছে নিন আর উপযুক্ত রোলের কার্ড আনলক করুন।",
+    honest: "সব উত্তরই ঠিক হতে পারে। আপনি আসলে কোনটা করতে চান, সেভাবেই বেছে নিন।",
     start: "গেম শুরু করুন",
-    resume: "আমার অভিযান চালিয়ে যাই",
-    settings: "গেম নিয়ন্ত্রণ",
-    autoAdvance: "স্বয়ংক্রিয়ভাবে এগিয়ে যান",
+    resume: "আগের জায়গা থেকে শুরু করি",
+    settings: "গেম সেটিংস",
+    autoAdvance: "অটোমেটিক পরের ধাপে যান",
     motion: "অ্যানিমেশন",
     compact: "কমপ্যাক্ট লেআউট",
     largeText: "বড় লেখা",
     progress: "এক্সপ্লোরার এক্সপি",
     complete: "সম্পন্ন",
-    choiceHint: "আপনার চাল বেছে নিন। প্রতিটি সিদ্ধান্ত এক্সপ্লোরারের লোডআউট বদলায়।",
+    choiceHint: "আপনার পছন্দ বেছে নিন। প্রতিটি সিদ্ধান্তে আপনার প্রোফাইল আপডেট হবে।",
     back: "পেছনে",
-    cancel: "অভিযান থেকে বের হন",
+    cancel: "বের হয়ে যান",
     next: "সামনে এগিয়ে যান",
-    analyze: "ক্যারিয়ার কার্ড আনলক করুন",
-    analyzing: "আপনার ক্যারিয়ার কার্ড প্যাক খোলা হচ্ছে...",
+    analyze: "ক্যারিয়ার কার্ড দেখুন",
+    analyzing: "আপনার ক্যারিয়ার কার্ড খোলা হচ্ছে...",
     milestone: "স্টেজ সম্পন্ন!",
-    saved: "এই ডিভাইসে অগ্রগতি সংরক্ষিত",
+    saved: "এই ডিভাইসে সেভ করা আছে",
     recommended: "পোর্টালের সংকেত পাওয়া গেছে",
     confirm: "ফিল্ড মিশন শুরুর আগে এই জগতে প্রবেশ করুন অথবা অন্য পোর্টাল বেছে নিন।",
     questions: "৮টি গেম মুভ",
@@ -411,7 +411,7 @@ const SECTOR_QUESTIONS: Record<'higher_studies' | 'job' | 'entrepreneurship', Qu
       options: [
         { text: { en: "Master's degree to learn one subject deeply", bn: "একটি বিষয়ে গভীরভাবে শিখতে মাস্টার্স ডিগ্রি" }, value: "Master's Degree" },
         { text: { en: "PhD or doctorate to do research and teach", bn: "গবেষণা ও শিক্ষকতার জন্য পিএইচডি বা ডক্টরেট" }, value: "PhD / Doctorate" },
-        { text: { en: "Professional certificate or diploma for job skills", bn: "চাকরির দক্ষতার জন্য পেশাগত সার্টিফিকেট বা ডিপ্লোমা" }, value: "Professional Certification / Diploma" }
+        { text: { en: "Professional certificate or diploma for job skills", bn: "চাকরির স্কিলর জন্য পেশাগত সার্টিফিকেট বা ডিপ্লোমা" }, value: "Professional Certification / Diploma" }
       ]
     },
     {
@@ -518,11 +518,11 @@ const SECTOR_QUESTIONS: Record<'higher_studies' | 'job' | 'entrepreneurship', Qu
       id: "e2",
       questionText: {
         en: "Which business skill would you most like to use?",
-        bn: "ব্যবসায় আপনি কোন দক্ষতাটি সবচেয়ে বেশি ব্যবহার করতে চান?"
+        bn: "ব্যবসায় আপনি কোন স্কিলটা সবচেয়ে বেশি কাজে লাগাতে চান?"
       },
       options: [
-        { text: { en: "Building the product and handling technology", bn: "পণ্য তৈরি ও প্রযুক্তির কাজ" }, value: "Product & Tech Builder" },
-        { text: { en: "Selling, marketing, and meeting customers", bn: "বিক্রি, মার্কেটিং ও গ্রাহকের সঙ্গে যোগাযোগ" }, value: "Sales & Marketing" },
+        { text: { en: "Building the product and handling technology", bn: "প্রোডাক্ট তৈরি ও টেকনোলজির কাজ" }, value: "Product & Tech Builder" },
+        { text: { en: "Selling, marketing, and meeting customers", bn: "সেলস, মার্কেটিং ও কাস্টমারের সাথে কথা বলা" }, value: "Sales & Marketing" },
         { text: { en: "Managing money, daily work, and business plans", bn: "টাকা, দৈনন্দিন কাজ ও ব্যবসার পরিকল্পনা পরিচালনা" }, value: "Operations & Finance" }
       ]
     },
@@ -1064,9 +1064,9 @@ export default function ExploreCareersPage() {
 
   function recommendationLabel(careerId: string) {
     const index = recommendations.findIndex(rec => rec.id === careerId)
-    if (index === 0) return lang === "bn" ? "শীর্ষ সুপারিশ" : "Top recommendation"
-    if (index > 0 && index < 4) return lang === "bn" ? "শক্তিশালী সুপারিশ" : "Strong recommendation"
-    return lang === "bn" ? "আরও বিবেচনা করুন" : "Also worth exploring"
+    if (index === 0) return lang === "bn" ? "সেরা পছন্দ" : "Top recommendation"
+    if (index > 0 && index < 4) return lang === "bn" ? "দারুণ ম্যাচ" : "Strong recommendation"
+    return lang === "bn" ? "আরও দেখতে পারেন" : "Also worth exploring"
   }
 
   async function saveCareerSelection(careerIds: string[]) {
@@ -1218,7 +1218,7 @@ export default function ExploreCareersPage() {
                   }`}
                 >
                   <span>{savedCareers.includes(currentCareerDetails.id) ? "❤️" : "🤍"}</span>
-                  <span>{savedCareers.includes(currentCareerDetails.id) ? (lang === 'bn' ? "সংরক্ষিত ক্যারিয়ার" : "Saved Career") : (lang === 'bn' ? "ক্যারিয়ার সংরক্ষণ" : "Save Career")}</span>
+                  <span>{savedCareers.includes(currentCareerDetails.id) ? (lang === 'bn' ? "সেভ করা ক্যারিয়ার" : "Saved Career") : (lang === 'bn' ? "ক্যারিয়ার সংরক্ষণ" : "Save Career")}</span>
                 </button>
 
                 <button
@@ -1228,7 +1228,7 @@ export default function ExploreCareersPage() {
                   className="flex-1 py-3 px-5 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-bold text-sm rounded-xl shadow-md transition active:scale-95 text-center flex items-center justify-center gap-2 cursor-pointer"
                 >
                   <span>🤝</span>
-                  <span>{lang === 'bn' ? "মেন্টরের সাথে যোগাযোগ" : "Connect Mentor"}</span>
+                  <span>{lang === 'bn' ? "মেন্টরের সাথে কথা বলুন" : "Connect Mentor"}</span>
                 </button>
 
                 <button
@@ -1256,10 +1256,10 @@ export default function ExploreCareersPage() {
             <div className="flex border-b border-slate-200 mt-10 overflow-x-auto whitespace-nowrap scrollbar-none -mx-6 sm:-mx-8 lg:-mx-10 px-6 sm:px-8 lg:px-10">
               {([
                 { key: 'overview', bn: 'ওভারভিউ', en: 'Overview' },
-                { key: 'skills', bn: 'প্রয়োজনীয় দক্ষতা', en: 'Skills' },
+                { key: 'skills', bn: 'দরকারি স্কিল', en: 'Skills' },
                 { key: 'day_in_the_life', bn: 'দৈনিক জীবন', en: 'Day in the Life' },
                 { key: 'roadmap', bn: 'রোডম্যাপ', en: 'Roadmap' },
-                { key: 'resources', bn: 'শেখার সম্পদ', en: 'Resources' },
+                { key: 'resources', bn: 'লার্নিং রিসোর্স', en: 'Resources' },
                 { key: 'similar_careers', bn: 'অনুরূপ ক্যারিয়ার', en: 'Similar Careers' }
               ] as const).map(tab => (
                 <button
@@ -1374,7 +1374,7 @@ export default function ExploreCareersPage() {
                   {/* Top Skills Required Card */}
                   <div className="bg-white border border-slate-200 rounded-3xl p-6 shadow-sm">
                     <h3 className="font-extrabold text-slate-900 text-base mb-4 flex items-center gap-2">
-                      <span>⚡</span> {lang === 'bn' ? "শীর্ষ দক্ষতা সমূহ" : "Top Skills Required"}
+                      <span>⚡</span> {lang === 'bn' ? "প্রধান স্কিলসমূহ" : "Top Skills Required"}
                     </h3>
                     
                     <div className="space-y-4">
@@ -1408,7 +1408,7 @@ export default function ExploreCareersPage() {
             {detailTab === 'skills' && (
               <div className="bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-sm space-y-6">
                 <h3 className="font-extrabold text-slate-900 text-lg flex items-center gap-2">
-                  <span>🛠️</span> {lang === 'bn' ? "দক্ষতা ও সরঞ্জাম সমূহ" : "Skills & Tools Breakdown"}
+                  <span>🛠️</span> {lang === 'bn' ? "স্কিল ও টুলস" : "Skills & Tools Breakdown"}
                 </h3>
                 
                 <div className="grid gap-6 sm:grid-cols-2">
@@ -1481,7 +1481,7 @@ export default function ExploreCareersPage() {
             {detailTab === 'resources' && (
               <div className="bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-sm space-y-6">
                 <h3 className="font-extrabold text-slate-900 text-lg flex items-center gap-2">
-                  <span>📚</span> {lang === 'bn' ? "প্রস্তাবিত শেখার সম্পদ" : "Recommended Learning Resources"}
+                  <span>📚</span> {lang === 'bn' ? "প্রস্তাবিত লার্নিং রিসোর্স" : "Recommended Learning Resources"}
                 </h3>
                 
                 <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -1566,7 +1566,7 @@ export default function ExploreCareersPage() {
             <div className="relative flex flex-col md:flex-row md:items-center justify-between gap-6">
               <div className="space-y-2 max-w-xl">
                 <span className="inline-block px-3 py-1 bg-indigo-50 text-indigo-700 text-xs font-bold rounded-full uppercase tracking-wider">
-                  {lang === 'bn' ? "২. ফলাফল ও সুপারিশ" : "2. Explore Career Matches"}
+                  {lang === 'bn' ? "২. ফলাফল ও সাজেশন" : "2. Explore Career Matches"}
                 </span>
                 <h1 className="text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
                   {lang === 'bn' ? "আপনার উপযুক্ত ক্যারিয়ারসমূহ" : "Recommended Careers For You"}
@@ -1578,7 +1578,7 @@ export default function ExploreCareersPage() {
 
               {/* Large Personality Badge */}
               <div className="bg-gradient-to-br from-blue-600 to-indigo-600 p-6 sm:p-8 rounded-2xl text-center text-white shrink-0 shadow-lg shadow-blue-100 flex flex-col justify-center items-center">
-                <p className="text-blue-100 text-xs font-bold tracking-wider uppercase mb-1">{lang === 'bn' ? "বিশ্লেষণের ভিত্তি" : "Matching signals"}</p>
+                <p className="text-blue-100 text-xs font-bold tracking-wider uppercase mb-1">{lang === 'bn' ? "অ্যানালাইসিসের ভিত্তি" : "Matching signals"}</p>
                 <h2 className="text-3xl sm:text-4xl font-black tracking-tight">{user?.mbti || localMbti || (lang === 'bn' ? "ফর্ম + গেম" : "FORM + GAMES")}</h2>
                 <p className="text-blue-200 text-[10px] font-semibold mt-2 max-w-[150px] uppercase">{lang === 'bn' ? "ব্যক্তিগত ক্যারিয়ার প্রোফাইল" : "Personal career profile"}</p>
               </div>
@@ -1628,7 +1628,7 @@ export default function ExploreCareersPage() {
                     {lang === 'bn' ? 'তথ্য দিন, ২টি ছোট গেম খেলুন, ক্যারিয়ার খুঁজুন' : 'Share your profile, play 2 short games, find your careers'}
                   </h3>
                   <p className="mt-3 text-sm leading-relaxed text-slate-300 sm:text-base">
-                    {lang === 'bn' ? 'আপনার পড়াশোনা, আগ্রহ, দক্ষতা ও লক্ষ্য জানিয়ে দুটি দ্রুত গেম খেলুন। সব ফল মিলিয়ে আপনার জন্য ক্যারিয়ার সুপারিশ তৈরি হবে।' : 'Tell us about your education, interests, skills, and goals, then play two quick games. We combine everything to recommend careers for you.'}
+                    {lang === 'bn' ? 'আপনার পড়াশোনা, আগ্রহ, স্কিল ও লক্ষ্য জানিয়ে দুটি দ্রুত গেম খেলুন। সব ফল মিলিয়ে আপনার জন্য ক্যারিয়ার সাজেশন তৈরি হবে।' : 'Tell us about your education, interests, skills, and goals, then play two quick games. We combine everything to recommend careers for you.'}
                   </p>
                   <div className="mt-5 flex flex-wrap gap-2">
                     {[(lang === 'bn' ? '৫–৭ মিনিট' : '5–7 minutes'), (lang === 'bn' ? '১টি ফর্ম' : '1 simple form'), (lang === 'bn' ? '২টি ছোট গেম' : '2 short games')].map(item => (
@@ -1713,7 +1713,7 @@ export default function ExploreCareersPage() {
                   </h4>
                   <p className="text-xs text-slate-400 max-w-xs">
                     {lang === 'bn' 
-                      ? "জেমিআই এআই আপনার ব্যক্তিত্ব এবং উত্তরগুলো বিশ্লেষণ করে উপযুক্ত ক্যারিয়ারের পরামর্শ সাজাচ্ছে।" 
+                      ? "জেমিনি AI আপনার পার্সোনালিটি আর উত্তরগুলো অ্যানালাইজ করে উপযুক্ত ক্যারিয়ার সাজাচ্ছে।" 
                       : "Gemini AI is analyzing your responses against your MBTI profile to select matching roles."
                     }
                   </p>
@@ -1749,7 +1749,7 @@ export default function ExploreCareersPage() {
                   <div className="flex max-w-full gap-2 overflow-x-auto pb-1">
                   {[
                     { icon: '📝', en: { name: 'Profile form' }, bn: { name: 'তথ্য ফর্ম' }, total: 1 },
-                    { icon: '🎮', en: { name: 'Skill games' }, bn: { name: 'দক্ষতার গেম' }, total: 2 },
+                    { icon: '🎮', en: { name: 'Skill games' }, bn: { name: 'স্কিল গেমস' }, total: 2 },
                     { icon: '✨', en: { name: 'Your matches' }, bn: { name: 'আপনার ফলাফল' }, total: 1 },
                   ].map((phase, phaseIndex) => {
                       const phaseCompleted = phaseIndex === 0 ? validateForm() : phaseIndex === 1 ? Object.keys(gameAnswers).length === 2 : false
@@ -1884,7 +1884,7 @@ export default function ExploreCareersPage() {
                       ))}
                     </div>
                     <label className="block rounded-2xl border border-slate-700 bg-slate-950/35 p-4">
-                      <span className="flex justify-between text-xs font-black text-white"><span>{lang === 'bn' ? 'নিজের দক্ষতার ওপর আস্থা' : 'Confidence in your skills'}</span><span className="text-cyan-300">{careerIntake.confidence}/5</span></span>
+                      <span className="flex justify-between text-xs font-black text-white"><span>{lang === 'bn' ? 'নিজের স্কিলর ওপর আস্থা' : 'Confidence in your skills'}</span><span className="text-cyan-300">{careerIntake.confidence}/5</span></span>
                       <input type="range" min="1" max="5" value={careerIntake.confidence} onChange={event => updateCareerIntake('confidence', Number(event.target.value))} className="mt-4 w-full accent-indigo-500" />
                     </label>
                     {flowError && <p role="alert" className="rounded-xl border border-rose-400/30 bg-rose-400/10 px-4 py-3 text-xs font-bold text-rose-200">{flowError}</p>}
@@ -1917,9 +1917,9 @@ export default function ExploreCareersPage() {
 
                 {assessStep === 3 && confirmedSector && (
                   <div className="space-y-5">
-                    <div className="rounded-3xl border border-emerald-400/25 bg-emerald-400/10 p-6 text-center"><span className="text-5xl" aria-hidden="true">🏆</span><h4 className="mt-3 text-2xl font-black text-white">{lang === 'bn' ? 'সব প্রস্তুত!' : 'You are all set!'}</h4><p className="mt-2 text-sm text-slate-300">{lang === 'bn' ? 'আপনার তথ্য ও দুইটি গেমের ফল একসঙ্গে বিশ্লেষণ করা হবে।' : 'Your profile and both game results will be analyzed together.'}</p></div>
+                    <div className="rounded-3xl border border-emerald-400/25 bg-emerald-400/10 p-6 text-center"><span className="text-5xl" aria-hidden="true">🏆</span><h4 className="mt-3 text-2xl font-black text-white">{lang === 'bn' ? 'সব প্রস্তুত!' : 'You are all set!'}</h4><p className="mt-2 text-sm text-slate-300">{lang === 'bn' ? 'আপনার তথ্য ও দুইটি গেমের ফল একসঙ্গে অ্যানালাইসিস করা হবে।' : 'Your profile and both game results will be analyzed together.'}</p></div>
                     <div className="grid gap-3 sm:grid-cols-3"><div className="rounded-2xl border border-slate-700 bg-slate-950/40 p-4"><p className="text-[10px] font-black uppercase text-slate-500">{lang === 'bn' ? 'লক্ষ্য' : 'Goal'}</p><p className="mt-1 text-sm font-bold text-white">{lang === 'bn' ? INTAKE_BN[careerIntake.goal] : careerIntake.goal}</p></div><div className="rounded-2xl border border-slate-700 bg-slate-950/40 p-4"><p className="text-[10px] font-black uppercase text-slate-500">{lang === 'bn' ? 'সমস্যা সমাধান' : 'Problem solving'}</p><p className="mt-1 text-sm font-bold text-white">{Number(gameAnswers.logic) === 30 ? (lang === 'bn' ? 'শক্তিশালী যুক্তি' : 'Strong logic') : (lang === 'bn' ? 'চ্যালেঞ্জ থেকে শেখে' : 'Learns through challenge')}</p></div><div className="rounded-2xl border border-slate-700 bg-slate-950/40 p-4"><p className="text-[10px] font-black uppercase text-slate-500">{lang === 'bn' ? 'কাজের ধরন' : 'Work approach'}</p><p className="mt-1 text-sm font-bold text-white">{gameAnswers.planning === 'plan' ? (lang === 'bn' ? 'পরিকল্পনামুখী' : 'Planning') : (lang === 'bn' ? 'মানিয়ে নিতে দক্ষ' : 'Adaptability')}</p></div></div>
-                    <div className="rounded-2xl border border-indigo-400/25 bg-indigo-400/10 p-4"><p className="text-xs text-indigo-100">{lang === 'bn' ? 'প্রাথমিক পথ: ' : 'Likely direction: '}<strong className="text-white">{CAREER_WORLDS[confirmedSector][lang].name}</strong>. {lang === 'bn' ? 'চূড়ান্ত সুপারিশে সব তথ্য ব্যবহার করা হবে।' : 'All signals will be used for the final recommendations.'}</p></div>
+                    <div className="rounded-2xl border border-indigo-400/25 bg-indigo-400/10 p-4"><p className="text-xs text-indigo-100">{lang === 'bn' ? 'প্রাথমিক পথ: ' : 'Likely direction: '}<strong className="text-white">{CAREER_WORLDS[confirmedSector][lang].name}</strong>. {lang === 'bn' ? 'চূড়ান্ত সাজেশনে সব তথ্য ব্যবহার করা হবে।' : 'All signals will be used for the final recommendations.'}</p></div>
                   </div>
                 )}
 

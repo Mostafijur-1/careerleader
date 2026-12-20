@@ -247,7 +247,7 @@ export default function AuthModal({ isOpen, onClose }: AuthModalProps) {
 
           <p className="text-center text-[11px] font-semibold leading-5 text-gray-400">
             {lang === "bn"
-              ? "আপনার সেশন এই ডিভাইসে নিরাপদ কুকির মাধ্যমে সংরক্ষিত থাকবে।"
+              ? "আপনার সেশন এই ডিভাইসে নিরাপদ কুকির মাধ্যমে সেভ করা থাকবে।"
               : "Your session is kept on this device using a secure sign-in cookie."}
           </p>
 
